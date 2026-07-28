@@ -6,24 +6,26 @@ This file maps the manuscript's candidate claims to their evidence and states
 what must not be inferred from the executable checks.
 
 This index is navigational metadata, not mathematical evidence. Canonical
-repository: `ipitchford/exotic-affine-spheres-quadratic-cubic`; candidate tag:
-`v0.1-candidate`.
+repository: `ipitchford/exotic-affine-spheres-quadratic-cubic`; current
+candidate tag: `v0.1.1`.
 
 ## Persistent archival identity
 
 ```yaml
 repository: https://github.com/ipitchford/exotic-affine-spheres-quadratic-cubic
 release_status: unrefereed candidate manuscript
-version: 0.1-candidate
+version: 0.1.1
 zenodo:
-  record_id: 21647607
-  record_url: https://zenodo.org/records/21647607
-  version_doi: 10.5281/zenodo.21647607
+  record_id: 21653108
+  record_url: https://zenodo.org/records/21653108
+  version_doi: 10.5281/zenodo.21653108
   concept_doi: 10.5281/zenodo.21647606
-  published_at: "2026-07-28T14:04:46.086672+00:00"
-  archive_file: exotic-affine-spheres-quadratic-cubic-0.1-candidate.zip
-  archive_sha256: 0f9ccc6d79944d3afc7ac1d6b54338a4eeaa4961c78af1d2c7ac406db4f1ffa0
-  scope: exact deposited candidate archive; excludes later repository-only metadata commits
+  archive_file: exotic-affine-spheres-quadratic-cubic-0.1.1.zip
+  scope: exact citation-robustness candidate archive; final archive hash is recorded outside the immutable tag archive
+previous_version:
+  version: 0.1-candidate
+  version_doi: 10.5281/zenodo.21647607
+  tag: v0.1-candidate
 ```
 
 ## Global status
@@ -38,6 +40,11 @@ zenodo:
 - **External human review:** none documented for the complete manuscript.
 - **Formalisation:** none documented.
 - **Complete novelty determination:** not performed.
+- **Citation robustness:** the committed WordPress snapshot is authoritative;
+  required comments and ecosystem links have deterministic offline checks and
+  a recorded multi-route live receipt.
+- **Claim-text invariant:** every byte of `paper.tex` before the bibliography
+  matches `v0.1-candidate`.
 
 ## Claim map
 
@@ -74,7 +81,8 @@ make PYTHON=.venv/bin/python verify
 
 The build compares the transcript and all three regenerated CSVs, checks that
 optimized mode refuses to discard assertions, runs positive resultant
-fixtures and a point-count ablation, and verifies `MANIFEST.sha256`.
+fixtures and a point-count ablation, verifies the citation snapshot and
+claim-text invariant, and verifies `MANIFEST.sha256`.
 
 ## Highest-value independent checks
 

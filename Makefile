@@ -7,7 +7,7 @@ TECTONIC ?= tectonic
 SHA256 ?= shasum -a 256
 
 .PHONY: all pdf pdf-tectonic check-pdf verify verify-normal verify-optimized \
-	verify-controls verify-manifest clean
+	verify-controls verify-citations citation-live verify-manifest clean
 
 TEX := paper.tex
 BUILD_DIR := build
@@ -16,6 +16,8 @@ VERIFY := verify_paper.py
 EXPECTED := verification_output.txt
 CONTROL := test_controls.py
 CONTROL_EXPECTED := negative_control_output.txt
+CITATION_VERIFY := verify_citation_snapshot.py
+CLAIM_PREFIX_SHA256 := f45aff52c706ebde27fc935ccc48701f63950bfbe57ea0ca483b332f2a417b1a
 CSV_FILES := quadratic_cubic_census_summary.csv \
 	quadratic_cubic_census_distribution.csv \
 	tangent_simple_root_statistics.csv
@@ -28,7 +30,7 @@ $(BUILD_DIR):
 $(GENERATED_DIR): | $(BUILD_DIR)
 	mkdir -p $(GENERATED_DIR)
 
-verify: verify-normal verify-optimized verify-controls verify-manifest
+verify: verify-normal verify-optimized verify-controls verify-citations verify-manifest
 
 verify-normal: | $(GENERATED_DIR)
 	$(PYTHON) $(VERIFY) --output-dir $(GENERATED_DIR) > $(BUILD_DIR)/verification_output.txt
@@ -48,6 +50,17 @@ verify-controls: | $(BUILD_DIR)
 	$(PYTHON) $(CONTROL) > $(BUILD_DIR)/negative_control_output.txt
 	diff -u $(CONTROL_EXPECTED) $(BUILD_DIR)/negative_control_output.txt
 	cat $(BUILD_DIR)/negative_control_output.txt
+
+verify-citations:
+	$(PYTHON) $(CITATION_VERIFY) --ecosystem \
+		--paper-comment 27960 --paper-comment 27965 --paper-comment 27968 \
+		--paper-prefix-sha256 $(CLAIM_PREFIX_SHA256)
+
+citation-live:
+	$(PYTHON) $(CITATION_VERIFY) --ecosystem --live \
+		--paper-comment 27960 --paper-comment 27965 --paper-comment 27968 \
+		--paper-prefix-sha256 $(CLAIM_PREFIX_SHA256) \
+		--receipt citation_verification_receipt.json
 
 verify-manifest:
 	$(SHA256) -c MANIFEST.sha256

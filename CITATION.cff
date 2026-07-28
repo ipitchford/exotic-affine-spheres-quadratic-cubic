@@ -15,21 +15,21 @@ abstract: >-
   affine five-space for every normalised quadratic-cubic slice, and analyse
   the characteristic-3 reduction, with exact symbolic and finite-field
   checks of selected formulae.
-version: 0.1-candidate
+version: 0.1.1
 date-released: 2026-07-28
 license: CC0-1.0
-doi: 10.5281/zenodo.21647607
+doi: 10.5281/zenodo.21653108
 identifiers:
   - type: doi
     value: 10.5281/zenodo.21647606
     description: Zenodo concept DOI for all versions
   - type: doi
-    value: 10.5281/zenodo.21647607
-    description: Zenodo DOI for the exact 0.1-candidate archive
+    value: 10.5281/zenodo.21653108
+    description: Zenodo DOI for the exact 0.1.1 citation-robustness archive
 repository-code: >-
   https://github.com/ipitchford/exotic-affine-spheres-quadratic-cubic
 url: >-
-  https://github.com/ipitchford/exotic-affine-spheres-quadratic-cubic/releases/tag/v0.1-candidate
+  https://github.com/ipitchford/exotic-affine-spheres-quadratic-cubic/releases/tag/v0.1.1
 keywords:
   - algebraic geometry
   - binary forms
@@ -45,4 +45,4 @@ preferred-citation:
   authors:
     - name: OpenAI Codex / Anthropic models
   year: 2026
-  doi: 10.5281/zenodo.21647607
+  doi: 10.5281/zenodo.21653108

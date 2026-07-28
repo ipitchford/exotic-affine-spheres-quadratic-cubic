@@ -1,0 +1,364 @@
+{
+  "generated_utc": "2026-07-28T19:02:46.712125+00:00",
+  "live_ecosystem": [
+    {
+      "live": {
+        "bytes": 7583,
+        "content_type": "application/json",
+        "effective_url": "https://zenodo.org/api/records/21479195",
+        "http_status": 200,
+        "sha256": "0cca56ff6c1980bc30be84c3c08da64ffa134aebba42730894f32b59abe9d0c7",
+        "status": "fetched"
+      },
+      "live_url": "https://zenodo.org/api/records/21479195",
+      "name": "Gallagher Zenodo record",
+      "snapshot_comment": 27973,
+      "snapshot_url": "https://zenodo.org/records/21479195",
+      "status": "confirmed_live_and_snapshot"
+    },
+    {
+      "live": {
+        "bytes": 72252,
+        "content_type": "text/html",
+        "effective_url": "https://jacobianfun.org/jacobian-explained",
+        "http_status": 200,
+        "sha256": "2e58a42819d8df97771e50227599d8733077a2dcf3f341007d642a310e75c8ff",
+        "status": "fetched"
+      },
+      "live_url": "https://jacobianfun.org/jacobian-explained",
+      "name": "Gallagher explainer",
+      "snapshot_comment": 27973,
+      "snapshot_url": "https://jacobianfun.org/jacobian-explained",
+      "status": "confirmed_live_and_snapshot"
+    },
+    {
+      "live": {
+        "bytes": 163882,
+        "content_type": "application/pdf",
+        "effective_url": "https://sbseminar.wordpress.com/wp-content/uploads/2026/07/jacobiantangentsweep.pdf",
+        "http_status": 200,
+        "sha256": "c0ff747adf69e8c76408764d2edfc6c2c44c99da749305234bb41f878f535e18",
+        "status": "fetched"
+      },
+      "live_url": "https://sbseminar.wordpress.com/wp-content/uploads/2026/07/jacobiantangentsweep.pdf",
+      "name": "Speyer tangent-sweep note",
+      "snapshot_comment": 27989,
+      "snapshot_url": "https://sbseminar.wordpress.com/wp-content/uploads/2026/07/jacobiantangentsweep.pdf",
+      "status": "confirmed_live_and_snapshot"
+    },
+    {
+      "live": {
+        "bytes": 151017,
+        "content_type": "text/html; charset=UTF-8",
+        "effective_url": "https://levjake.wordpress.com/2026/07/22/the-jacobian-conjecture-counterexample/",
+        "http_status": 200,
+        "sha256": "6e188866129e2b6fe27738ab2a46824cbd4147a3fe820618cdbd7c07d4c356db",
+        "status": "fetched"
+      },
+      "live_url": "https://levjake.wordpress.com/2026/07/22/the-jacobian-conjecture-counterexample/",
+      "name": "Levinson post",
+      "snapshot_comment": 27975,
+      "snapshot_url": "https://levjake.wordpress.com/2026/07/22/the-jacobian-conjecture-counterexample/",
+      "status": "confirmed_live_and_snapshot"
+    },
+    {
+      "live": {
+        "bytes": 124031,
+        "content_type": "text/html; charset=UTF-8",
+        "effective_url": "https://lovelylittlelemmas.rjprojects.net/a-nearly-coordinate-free-counterexample-to-the-jacobian-conjecture/",
+        "http_status": 200,
+        "sha256": "c98b78c40d4afe748525cc6771fbc2ffdbf269b690153fb0335a3f18904c706d",
+        "status": "fetched"
+      },
+      "live_url": "https://lovelylittlelemmas.rjprojects.net/a-nearly-coordinate-free-counterexample-to-the-jacobian-conjecture/",
+      "name": "van Dobben de Bruyn post",
+      "snapshot_comment": 27984,
+      "snapshot_url": "https://lovelylittlelemmas.rjprojects.net/a-nearly-coordinate-free-counterexample-to-the-jacobian-conjecture/",
+      "status": "confirmed_live_and_snapshot"
+    },
+    {
+      "live": {
+        "bytes": 952,
+        "content_type": "application/json; charset=utf-8",
+        "effective_url": "https://publish.x.com/oembed?url=https://twitter.com/littmath/status/2079353531430289734",
+        "http_status": 200,
+        "sha256": "01ef0db1374a0f03b618b2c425407a77834a8555032c949fb028067c9c458030",
+        "status": "fetched"
+      },
+      "live_url": "https://publish.twitter.com/oembed?url=https://twitter.com/littmath/status/2079353531430289734",
+      "name": "Litt post",
+      "snapshot_comment": 27958,
+      "snapshot_url": "https://x.com/littmath/status/2079353531430289734",
+      "status": "confirmed_live_and_snapshot"
+    },
+    {
+      "live": {
+        "bytes": 2746,
+        "content_type": "application/json",
+        "effective_url": "https://public-api.wordpress.com/rest/v1.1/sites/1217555/comments/27956",
+        "http_status": 200,
+        "sha256": "a10d7dbd8b876bb24249fa61ad0f2704fb3f97efcb4d43656f01dd13ad724bc6",
+        "status": "fetched"
+      },
+      "live_url": "https://public-api.wordpress.com/rest/v1.1/sites/1217555/comments/27956",
+      "name": "Silberman characteristic-p comment",
+      "snapshot_comment": 27956,
+      "snapshot_url": "https://sbseminar.wordpress.com/2026/07/20/the-new-counterexample-to-the-jacobian-conjecture/#comment-27956",
+      "status": "confirmed_live_and_snapshot"
+    },
+    {
+      "live": {
+        "bytes": 2835,
+        "content_type": "application/atom+xml; charset=utf-8",
+        "effective_url": "https://export.arxiv.org/api/query?id_list=2607.22198",
+        "http_status": 200,
+        "sha256": "7603e80947ab857b7ac279d70f65e24aee68e5598ae41be4628fa23c738ece08",
+        "status": "fetched"
+      },
+      "live_url": "https://export.arxiv.org/api/query?id_list=2607.22198",
+      "name": "Meng-Yang Hessian preprint",
+      "snapshot_comment": 27996,
+      "snapshot_url": "https://arxiv.org/abs/2607.22198",
+      "status": "confirmed_live_and_snapshot"
+    },
+    {
+      "live": {
+        "bytes": 2578,
+        "content_type": "application/atom+xml; charset=utf-8",
+        "effective_url": "https://export.arxiv.org/api/query?id_list=2607.19012",
+        "http_status": 200,
+        "sha256": "46af9e4eb9cd8fbbc9b02f5047f5fca69ef50f721948b04107f60a866e010309",
+        "status": "fetched"
+      },
+      "live_url": "https://export.arxiv.org/api/query?id_list=2607.19012",
+      "name": "Long SU(2) preprint",
+      "snapshot_comment": 27981,
+      "snapshot_url": "arXiv:2607.19012",
+      "status": "confirmed_live_and_snapshot"
+    }
+  ],
+  "live_network_used": true,
+  "live_wordpress": {
+    "27960": {
+      "api_confirmations": 3,
+      "confirmations": 5,
+      "routes": {
+        "full_replies_api": {
+          "bytes": 177891,
+          "content_type": "application/json",
+          "effective_url": "https://public-api.wordpress.com/rest/v1.1/sites/1217555/posts/7032/replies/?number=100",
+          "http_status": 200,
+          "sha256": "e2e099869b2bc94e7e17c5691429f97c44f08f52474461cf2cb1729a0d86bf24",
+          "status": "confirmed"
+        },
+        "individual_v1_1_api": {
+          "bytes": 6104,
+          "content_type": "application/json",
+          "effective_url": "https://public-api.wordpress.com/rest/v1.1/sites/1217555/comments/27960",
+          "http_status": 200,
+          "sha256": "ed45a410785727c26a67aecc3232e08f84a97796e157f0455e0fd3f9f0f07806",
+          "status": "confirmed"
+        },
+        "individual_v2_api": {
+          "bytes": 3045,
+          "content_type": "application/json; charset=UTF-8",
+          "effective_url": "https://public-api.wordpress.com/wp/v2/sites/1217555/comments/27960",
+          "http_status": 200,
+          "sha256": "31d1fd2ea97ebca185415059715a4ac929f6eb47b718c91c224059fc7abfa3a7",
+          "status": "confirmed"
+        },
+        "rendered_permalink": {
+          "bytes": 242211,
+          "content_type": "text/html; charset=UTF-8",
+          "effective_url": "https://sbseminar.wordpress.com/2026/07/20/the-new-counterexample-to-the-jacobian-conjecture/",
+          "http_status": 200,
+          "sha256": "33d9938bf2babf28acac13a930c2201fb49d8697c97a6c892570cc16c41135ab",
+          "status": "confirmed"
+        },
+        "replytocom_route": {
+          "bytes": 242245,
+          "content_type": "text/html; charset=UTF-8",
+          "effective_url": "https://sbseminar.wordpress.com/2026/07/20/the-new-counterexample-to-the-jacobian-conjecture/?replytocom=27960#respond",
+          "http_status": 200,
+          "sha256": "b44d549e52e5fb7b93ab6753a24cf138f93fde2ea3ace834a7efe81943536e7a",
+          "status": "confirmed"
+        }
+      },
+      "status": "passed"
+    },
+    "27965": {
+      "api_confirmations": 3,
+      "confirmations": 5,
+      "routes": {
+        "full_replies_api": {
+          "bytes": 177891,
+          "content_type": "application/json",
+          "effective_url": "https://public-api.wordpress.com/rest/v1.1/sites/1217555/posts/7032/replies/?number=100",
+          "http_status": 200,
+          "sha256": "e2e099869b2bc94e7e17c5691429f97c44f08f52474461cf2cb1729a0d86bf24",
+          "status": "confirmed"
+        },
+        "individual_v1_1_api": {
+          "bytes": 3445,
+          "content_type": "application/json",
+          "effective_url": "https://public-api.wordpress.com/rest/v1.1/sites/1217555/comments/27965",
+          "http_status": 200,
+          "sha256": "238facfaafa7e7ec82aa542784bdd6bb8c9aeafb9397e3e204657e64758114e1",
+          "status": "confirmed"
+        },
+        "individual_v2_api": {
+          "bytes": 1720,
+          "content_type": "application/json; charset=UTF-8",
+          "effective_url": "https://public-api.wordpress.com/wp/v2/sites/1217555/comments/27965",
+          "http_status": 200,
+          "sha256": "e5542428521035e36f25a5f49952c3a1c944c6addddd561dc5d0bb98e67f8c63",
+          "status": "confirmed"
+        },
+        "rendered_permalink": {
+          "bytes": 242211,
+          "content_type": "text/html; charset=UTF-8",
+          "effective_url": "https://sbseminar.wordpress.com/2026/07/20/the-new-counterexample-to-the-jacobian-conjecture/",
+          "http_status": 200,
+          "sha256": "33d9938bf2babf28acac13a930c2201fb49d8697c97a6c892570cc16c41135ab",
+          "status": "confirmed"
+        },
+        "replytocom_route": {
+          "bytes": 242255,
+          "content_type": "text/html; charset=UTF-8",
+          "effective_url": "https://sbseminar.wordpress.com/2026/07/20/the-new-counterexample-to-the-jacobian-conjecture/?replytocom=27965#respond",
+          "http_status": 200,
+          "sha256": "c8272076c6341912eba4650943eaea4be13baed10d550972138b1aa9c0a5e778",
+          "status": "confirmed"
+        }
+      },
+      "status": "passed"
+    },
+    "27968": {
+      "api_confirmations": 3,
+      "confirmations": 5,
+      "routes": {
+        "full_replies_api": {
+          "bytes": 177891,
+          "content_type": "application/json",
+          "effective_url": "https://public-api.wordpress.com/rest/v1.1/sites/1217555/posts/7032/replies/?number=100",
+          "http_status": 200,
+          "sha256": "e2e099869b2bc94e7e17c5691429f97c44f08f52474461cf2cb1729a0d86bf24",
+          "status": "confirmed"
+        },
+        "individual_v1_1_api": {
+          "bytes": 2700,
+          "content_type": "application/json",
+          "effective_url": "https://public-api.wordpress.com/rest/v1.1/sites/1217555/comments/27968",
+          "http_status": 200,
+          "sha256": "d3e387473fce03a5ef3589f5e1045232a45e74a08852ab33aa87c083ce4a7ba5",
+          "status": "confirmed"
+        },
+        "individual_v2_api": {
+          "bytes": 1662,
+          "content_type": "application/json; charset=UTF-8",
+          "effective_url": "https://public-api.wordpress.com/wp/v2/sites/1217555/comments/27968",
+          "http_status": 200,
+          "sha256": "88fb4fa7a55d6f8eaf69d7cefa69015cdece379040cad0d894a6e35210b73084",
+          "status": "confirmed"
+        },
+        "rendered_permalink": {
+          "bytes": 242211,
+          "content_type": "text/html; charset=UTF-8",
+          "effective_url": "https://sbseminar.wordpress.com/2026/07/20/the-new-counterexample-to-the-jacobian-conjecture/",
+          "http_status": 200,
+          "sha256": "33d9938bf2babf28acac13a930c2201fb49d8697c97a6c892570cc16c41135ab",
+          "status": "confirmed"
+        },
+        "replytocom_route": {
+          "bytes": 242250,
+          "content_type": "text/html; charset=UTF-8",
+          "effective_url": "https://sbseminar.wordpress.com/2026/07/20/the-new-counterexample-to-the-jacobian-conjecture/?replytocom=27968#respond",
+          "http_status": 200,
+          "sha256": "2550e9874d0c1d8690a3518249581df1ec75422262a17e4233e96031baead7b4",
+          "status": "confirmed"
+        }
+      },
+      "status": "passed"
+    }
+  },
+  "offline": {
+    "ecosystem": [
+      {
+        "name": "Gallagher Zenodo record",
+        "snapshot_comment": 27973,
+        "snapshot_url": "https://zenodo.org/records/21479195",
+        "status": "confirmed_in_committed_snapshot"
+      },
+      {
+        "name": "Gallagher explainer",
+        "snapshot_comment": 27973,
+        "snapshot_url": "https://jacobianfun.org/jacobian-explained",
+        "status": "confirmed_in_committed_snapshot"
+      },
+      {
+        "name": "Speyer tangent-sweep note",
+        "snapshot_comment": 27989,
+        "snapshot_url": "https://sbseminar.wordpress.com/wp-content/uploads/2026/07/jacobiantangentsweep.pdf",
+        "status": "confirmed_in_committed_snapshot"
+      },
+      {
+        "name": "Levinson post",
+        "snapshot_comment": 27975,
+        "snapshot_url": "https://levjake.wordpress.com/2026/07/22/the-jacobian-conjecture-counterexample/",
+        "status": "confirmed_in_committed_snapshot"
+      },
+      {
+        "name": "van Dobben de Bruyn post",
+        "snapshot_comment": 27984,
+        "snapshot_url": "https://lovelylittlelemmas.rjprojects.net/a-nearly-coordinate-free-counterexample-to-the-jacobian-conjecture/",
+        "status": "confirmed_in_committed_snapshot"
+      },
+      {
+        "name": "Litt post",
+        "snapshot_comment": 27958,
+        "snapshot_url": "https://x.com/littmath/status/2079353531430289734",
+        "status": "confirmed_in_committed_snapshot"
+      },
+      {
+        "name": "Silberman characteristic-p comment",
+        "snapshot_comment": 27956,
+        "snapshot_url": "https://sbseminar.wordpress.com/2026/07/20/the-new-counterexample-to-the-jacobian-conjecture/#comment-27956",
+        "status": "confirmed_in_committed_snapshot"
+      },
+      {
+        "name": "Meng-Yang Hessian preprint",
+        "snapshot_comment": 27996,
+        "snapshot_url": "https://arxiv.org/abs/2607.22198",
+        "status": "confirmed_in_committed_snapshot"
+      },
+      {
+        "name": "Long SU(2) preprint",
+        "snapshot_comment": 27981,
+        "snapshot_url": "arXiv:2607.19012",
+        "status": "confirmed_in_committed_snapshot"
+      }
+    ],
+    "paper_comment_permalinks": [
+      27960,
+      27965,
+      27968
+    ],
+    "paper_prefix_sha256": "f45aff52c706ebde27fc935ccc48701f63950bfbe57ea0ca483b332f2a417b1a",
+    "required_comments": [
+      27960,
+      27965,
+      27968
+    ],
+    "snapshot": {
+      "bytes": 177891,
+      "found": 41,
+      "path": "thread_snapshot_2026-07-28.json",
+      "sha256": "e2e099869b2bc94e7e17c5691429f97c44f08f52474461cf2cb1729a0d86bf24",
+      "unique_comment_ids": 41
+    },
+    "status": "passed"
+  },
+  "repository": "exotic-affine-spheres-quadratic-cubic",
+  "schema_version": 1,
+  "status": "passed"
+}

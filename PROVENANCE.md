@@ -45,6 +45,12 @@ expect the construction to work once both factor degrees exceeded one. The
 sequel credits that indication. Its candidate additions are the explicit
 Grothendieck-class identity and the all-functional complex argument.
 
+`SOURCES.md` gives the exact Mondal, Skooi and Speyer comment permalinks.
+`thread_snapshot_2026-07-28.json` is the authoritative, hash-bound public-API
+state used for this release because the rendered WordPress page is
+cache-volatile. The snapshot is third-party archival material and is not
+included in the repository's CC0 dedication.
+
 ## Priority caution
 
 The literature changed rapidly during 20–27 July 2026. No claim of priority

@@ -12,6 +12,10 @@ websites, software dependencies, trademarks, model or provider names, or
 fonts embedded in generated PDFs. Model and provider names are provenance
 labels and do not imply that the providers affirm this dedication.
 
+In particular, `thread_snapshot_2026-07-28.json` reproduces third-party
+WordPress comments as archival evidence and is not dedicated under CC0 by
+this repository.
+
 Ian Pitchford is the repository publisher and CC0 affirmer only for rights he
 holds. Requests to cite the version and preserve its unrefereed-candidate
 status are scholarly requests, not conditions on reuse under CC0.

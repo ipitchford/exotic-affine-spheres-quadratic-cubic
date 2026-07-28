@@ -1,10 +1,48 @@
 <!-- SPDX-License-Identifier: CC0-1.0 -->
 
-# Exotic affine three-spheres and the quadratic–cubic obstruction — v0.1 candidate
+# Release notes
+
+## v0.1.1 — citation robustness — 28 July 2026
 
 **Status: unrefereed candidate mathematical manuscript.**
 
-## Persistent archive
+**citation robustness release after a cache-induced verification scare; no claims changed.**
+
+- Exact version DOI:
+  [10.5281/zenodo.21653108](https://doi.org/10.5281/zenodo.21653108)
+- Concept DOI:
+  [10.5281/zenodo.21647606](https://doi.org/10.5281/zenodo.21647606)
+- GitHub tag:
+  [`v0.1.1`](https://github.com/ipitchford/exotic-affine-spheres-quadratic-cubic/releases/tag/v0.1.1)
+- Archive: `exotic-affine-spheres-quadratic-cubic-0.1.1.zip`
+
+This release commits the exact 41-reply WordPress API response used for
+provenance, adds direct permalinks for Skooi, Shubhodip Mondal and David
+Speyer, and expands the contemporaneous-ecosystem source map. The rendered
+page is documented as cache-volatile; the hash-bound snapshot is
+authoritative.
+
+The deterministic gate checks the snapshot, source links and manuscript
+permalinks. The release-time gate checks three API and two rendered routes per
+load-bearing comment and records external-source fetches. A single not-found
+route escalates to multi-route confirmation rather than auto-failing.
+
+The only `paper.tex` changes are inside the bibliography entry for the public
+thread. The SHA-256 of every byte before `\begin{thebibliography}` remains
+`f45aff52c706ebde27fc935ccc48701f63950bfbe57ea0ca483b332f2a417b1a`,
+identical to `v0.1-candidate`. The mathematical claim text, checker,
+generated ledgers and assurance class are unchanged.
+
+The raw thread snapshot contains third-party comments and is excluded from
+the repository's CC0 dedication. The final archive SHA-256 and Zenodo
+publication timestamp are recorded in release metadata outside the immutable
+tag archive.
+
+## v0.1-candidate — initial candidate release
+
+**Status: unrefereed candidate mathematical manuscript.**
+
+### Persistent archive
 
 - **Exact candidate version DOI:** [10.5281/zenodo.21647607](https://doi.org/10.5281/zenodo.21647607)
 - **Concept DOI for all versions:** [10.5281/zenodo.21647606](https://doi.org/10.5281/zenodo.21647606)

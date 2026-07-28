@@ -4,9 +4,10 @@
 
 ## Current status
 
-The paper is an **unrefereed candidate manuscript**, version 0.1-candidate.
-Its manuscript date is 27 July 2026; its first GitHub candidate release date
-is 28 July 2026. It should be cited with the candidate status preserved.
+The paper is an **unrefereed candidate manuscript**, version 0.1.1. Its
+mathematical claim text remains that of the 27 July 2026 manuscript; version
+0.1.1 is a citation-robustness release dated 28 July 2026. It should be cited
+with the candidate status preserved.
 
 ## What has been checked for this release
 
@@ -22,6 +23,12 @@ is 28 July 2026. It should be cited with the candidate status preserved.
 - Regenerated CSVs match the checked-in tables byte-for-byte; optimized mode
   fails closed; known resultant fixtures pass; and a deliberately ablated
   point-count formula is rejected.
+- The authoritative 41-reply WordPress API snapshot is hash-bound; the three
+  load-bearing comment identities, timestamps, permalinks and attribution
+  phrases pass the offline gate. At release time, each also passed three API
+  and two rendered routes.
+- Every byte of `paper.tex` before the bibliography matches the original
+  `v0.1-candidate` manuscript, so no claim text changed in version 0.1.1.
 - A separate Anthropic-model audit is repository-reported, but its underlying
   artefact is not included and it is not treated as independent external
   reproduction.

@@ -2,10 +2,10 @@
   "schema_version": 1,
   "title": "Exotic affine three-spheres and the quadratic-cubic obstruction in binary-form factorisation spaces",
   "status": "unrefereed candidate manuscript",
-  "version": "0.1-candidate",
+  "version": "0.1.1",
   "manuscript_date": "2026-07-27",
   "first_public_candidate_release": "2026-07-28",
-  "receipt_generated_utc": "2026-07-28T01:26:45Z",
+  "receipt_generated_utc": "2026-07-28T19:16:45Z",
   "source_archive": {
     "name": "exotic_affine_spheres_quadratic_cubic_candidate_bundle.zip",
     "sha256": "eb519d08747e8354862f14eb62da4133e2863198fee8e3f0a9ed3eec49d1e6ea",
@@ -15,17 +15,24 @@
   },
   "zenodo": {
     "instance": "https://zenodo.org",
-    "record_id": 21647607,
-    "record_url": "https://zenodo.org/records/21647607",
-    "version_doi": "10.5281/zenodo.21647607",
+    "record_id": 21653108,
+    "record_url": "https://zenodo.org/records/21653108",
+    "version_doi": "10.5281/zenodo.21653108",
     "concept_doi": "10.5281/zenodo.21647606",
-    "published_at": "2026-07-28T14:04:46.086672+00:00",
+    "published_at": null,
     "archive": {
-      "name": "exotic-affine-spheres-quadratic-cubic-0.1-candidate.zip",
-      "sha256": "0f9ccc6d79944d3afc7ac1d6b54338a4eeaa4961c78af1d2c7ac406db4f1ffa0"
+      "name": "exotic-affine-spheres-quadratic-cubic-0.1.1.zip",
+      "sha256": null,
+      "sha256_location": "GitHub release metadata and post-publication readback; omitted here to avoid a self-referential archive hash"
     },
-    "metadata_scope": "Post-deposition archival metadata; the immutable Zenodo ZIP does not include later repository-only DOI metadata commits.",
-    "new_verification_replay": false
+    "metadata_scope": "Reserved exact DOI sealed into the v0.1.1 archive before publication.",
+    "new_verification_replay": true
+  },
+  "previous_zenodo_version": {
+    "record_id": 21647607,
+    "version_doi": "10.5281/zenodo.21647607",
+    "tag": "v0.1-candidate",
+    "archive_sha256": "0f9ccc6d79944d3afc7ac1d6b54338a4eeaa4961c78af1d2c7ac406db4f1ffa0"
   },
   "foundation_repository": "ipitchford/degree-difference-affine-slices",
   "foundation_commit": "38bb6c2054fd1e231233ee9c1bbd8ebf7b666685",
@@ -47,6 +54,25 @@
     "generated_csv_comparisons": "passed",
     "optimized_mode_control": "failed closed as required",
     "positive_resultant_fixtures": "passed",
+    "citation_snapshot": {
+      "status": "passed",
+      "path": "thread_snapshot_2026-07-28.json",
+      "sha256": "e2e099869b2bc94e7e17c5691429f97c44f08f52474461cf2cb1729a0d86bf24",
+      "comments": 41,
+      "required_comment_ids": [
+        27960,
+        27965,
+        27968
+      ],
+      "live_routes_per_comment": 5,
+      "live_receipt": "citation_verification_receipt.json"
+    },
+    "claim_text_guard": {
+      "scope": "paper.tex bytes before \\\\begin{thebibliography}",
+      "baseline_tag": "v0.1-candidate",
+      "sha256": "f45aff52c706ebde27fc935ccc48701f63950bfbe57ea0ca483b332f2a417b1a",
+      "status": "passed"
+    },
     "semantic_ablation": {
       "change": "omitted the -q^3 term from the point-count formula",
       "q": 2,
@@ -55,7 +81,7 @@
       "status": "passed"
     },
     "manifest_check": "passed",
-    "network_calls": false,
+    "network_calls": "none in deterministic replay; release-time citation gate used live routes",
     "random_choices": false
   },
   "pdf": {
@@ -71,15 +97,18 @@
     "byte_reproducible_across_tex_distributions": false
   },
   "sha256": {
-    "paper.pdf": "8e0112cadaea42d6b39aa843e87026be27eb865b70658f8f4e33599babbe5c1e",
-    "paper.tex": "2016896f6355b2136b4a68efcfde7ccda2c3112aaf52b909bbb1f0e99fb2b4b3",
+    "paper.pdf": "de4d8bf61c5cef43af833e6273cee1aebb8e717d4284de00e8d9045ecf65c43a",
+    "paper.tex": "74cbe63682acf8a168fc9a808a754767859cb60364d8f46569b032909726c156",
     "verify_paper.py": "bd4a2854a7d0cca7e9d899116c7dfdda5ec1b0138b7d97863c82b033dbace57d",
     "verification_output.txt": "8ffca6118980a5e4ababb68ef7770edf42c69e937b5d5430d792def53c1e78f1",
     "test_controls.py": "e3675143b497b1b60c0a5e8a59ed240a5411c36cb10ea7a90cc8750848a30c9c",
     "negative_control_output.txt": "95995a6b974caa8c68c2949c6bf7c4246238685c1f5bcb0bbc33d7109a0cfd66",
     "quadratic_cubic_census_summary.csv": "7044f1005cf171869debb7f11463bd15ce3d5b98e1fb1bd2efd8753f6e9fcf0e",
     "quadratic_cubic_census_distribution.csv": "9c964b0ebbe1123b55a5fcea14dbbcb9443343dd36f6a3ff6c88565b213e124d",
-    "tangent_simple_root_statistics.csv": "83899a6e7c99e92f963f7bd4f4de4dc1aebc95f5c8533a348e109c3904e421cc"
+    "tangent_simple_root_statistics.csv": "83899a6e7c99e92f963f7bd4f4de4dc1aebc95f5c8533a348e109c3904e421cc",
+    "thread_snapshot_2026-07-28.json": "e2e099869b2bc94e7e17c5691429f97c44f08f52474461cf2cb1729a0d86bf24",
+    "verify_citation_snapshot.py": "3dd13c05decb93909d472fddb04b69dcbedaa802c64eb00cc551450547771cec",
+    "citation_verification_receipt.json": "1f2e2d168f2366f36e0b45e650c62492b597e3e1e5253e1a8bcbc6978449069c"
   },
   "assurance_boundary": "Replay checks encoded identities, finite-field enumerations, recorded tables, and controls; it is not independent external reproduction, peer review, proof-assistant formalisation, or a complete novelty determination."
 }

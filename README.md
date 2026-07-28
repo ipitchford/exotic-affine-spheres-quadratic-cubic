@@ -12,15 +12,18 @@
 
 ## Persistent archive
 
-- **Exact candidate version:** [10.5281/zenodo.21647607](https://doi.org/10.5281/zenodo.21647607)
+- **Current version:** `0.1.1` (unrefereed candidate)
+- **Exact version DOI:** [10.5281/zenodo.21653108](https://doi.org/10.5281/zenodo.21653108)
 - **All versions:** [10.5281/zenodo.21647606](https://doi.org/10.5281/zenodo.21647606)
-- **Zenodo record:** [21647607](https://zenodo.org/records/21647607)
-- **Deposited file:** `exotic-affine-spheres-quadratic-cubic-0.1-candidate.zip`
-- **Deposited file SHA-256:** `0f9ccc6d79944d3afc7ac1d6b54338a4eeaa4961c78af1d2c7ac406db4f1ffa0`
+- **Zenodo record:** [21653108](https://zenodo.org/records/21653108)
+- **GitHub tag:** [`v0.1.1`](https://github.com/ipitchford/exotic-affine-spheres-quadratic-cubic/releases/tag/v0.1.1)
+- **Archive:** `exotic-affine-spheres-quadratic-cubic-0.1.1.zip`
 
-The version DOI identifies the exact deposited `0.1-candidate` archive. Later
-repository-only metadata commits, including the commit that adds these DOI
-links, are not part of that immutable ZIP.
+The exact DOI identifies the `v0.1.1` citation-robustness archive. Its final
+SHA-256 and Zenodo publication timestamp are recorded outside the immutable
+tag archive in the GitHub release and post-publication readback, avoiding a
+self-referential archive hash. The previous exact version remains
+[10.5281/zenodo.21647607](https://doi.org/10.5281/zenodo.21647607).
 
 This bundle continues the candidate manuscript
 [*The degree-difference principle and affine slices of binary-form
@@ -52,7 +55,11 @@ The sequel presents three principal results:
    semantics, and external validation.
 6. [`PROVENANCE.md`](PROVENANCE.md) and [`SOURCES.md`](SOURCES.md) — roles,
    antecedents, and source-specific credit.
-7. [`REPLAY_RECEIPT.md`](REPLAY_RECEIPT.md) and
+7. [`thread_snapshot_2026-07-28.json`](thread_snapshot_2026-07-28.json),
+   [`verify_citation_snapshot.py`](verify_citation_snapshot.py), and
+   [`citation_verification_receipt.json`](citation_verification_receipt.json)
+   — immutable source state and offline/live citation gates.
+8. [`REPLAY_RECEIPT.md`](REPLAY_RECEIPT.md) and
    [`MANIFEST.sha256`](MANIFEST.sha256) — environment, commands, and release
    hashes.
 
@@ -73,6 +80,12 @@ byte-for-byte with the checked-in CSVs. The verifier refuses to run under
 skipping assertions. A semantic control also omits the `-q^3` term from the
 point-count formula and requires the resulting mismatch. The full census
 takes about 11–14 seconds in the recorded environments.
+
+The same target checks the committed 41-reply WordPress snapshot, all required
+permalinks and the byte-invariance of every manuscript line before the
+bibliography. The optional `make citation-live` release gate checks three API
+routes and two rendered routes per load-bearing comment. A single cache-hidden
+route escalates to the remaining routes rather than auto-failing.
 
 ## PDF rebuild
 

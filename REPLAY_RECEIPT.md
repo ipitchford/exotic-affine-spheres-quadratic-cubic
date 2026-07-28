@@ -6,14 +6,28 @@
 
 - **Title:** *Exotic affine three-spheres and the quadratic-cubic obstruction in binary-form factorisation spaces*
 - **Status:** unrefereed candidate manuscript
-- **Version:** 0.1-candidate
+- **Version:** 0.1.1
+- **Candidate tag:** `v0.1.1`
 - **Manuscript date:** 27 July 2026
 - **First public candidate release:** 28 July 2026
-- **Receipt generated:** 2026-07-28T01:26:45Z
+- **Citation-robustness release:** 28 July 2026
+- **Receipt generated:** 2026-07-28T19:16:45Z
 - **Foundation paper:** public commit `38bb6c2054fd1e231233ee9c1bbd8ebf7b666685` of `ipitchford/degree-difference-affine-slices`
 - **Supplied archive SHA-256:** `eb519d08747e8354862f14eb62da4133e2863198fee8e3f0a9ed3eec49d1e6ea`
 
-## Post-deposition archival addendum
+## Version 0.1.1 archival identity
+
+- **Exact version DOI:** [10.5281/zenodo.21653108](https://doi.org/10.5281/zenodo.21653108)
+- **Concept DOI:** [10.5281/zenodo.21647606](https://doi.org/10.5281/zenodo.21647606)
+- **Record:** [https://zenodo.org/records/21653108](https://zenodo.org/records/21653108)
+- **Archive:** `exotic-affine-spheres-quadratic-cubic-0.1.1.zip`
+
+The reserved exact DOI and tag are sealed into the archive. The archive cannot
+contain its own final SHA-256 or publication timestamp without changing
+itself; those values are recorded in the GitHub release and post-publication
+readback without moving `v0.1.1`.
+
+## Previous v0.1-candidate archival addendum
 
 Added after the original replay to record the subsequently published Zenodo
 archive. This is publication metadata, not a new verification replay, and it
@@ -58,7 +72,22 @@ The final command:
 3. compares all three generated CSVs byte-for-byte with the checked-in tables;
 4. requires optimized mode to fail closed with the expected diagnostic;
 5. runs known resultant fixtures and a point-count formula ablation; and
-6. verifies `MANIFEST.sha256`.
+6. verifies the immutable WordPress snapshot, required comment identities,
+   source links and paper permalinks;
+7. proves that every manuscript byte before the bibliography matches
+   `v0.1-candidate`; and
+8. verifies `MANIFEST.sha256`.
+
+The separate release-time command
+
+```sh
+make PYTHON=.venv/bin/python citation-live
+```
+
+confirmed all three load-bearing comments through the complete replies API,
+their individual v1.1 and v2 APIs, the rendered page, and `replytocom`
+routes. It also fetched all requested ecosystem sources. The exact route
+results are in `citation_verification_receipt.json`.
 
 The candidate-release replay completed successfully in about 12 seconds on
 the recorded Mac environment. Runtime is descriptive, not a performance
@@ -85,12 +114,15 @@ identity across TeX distributions is not claimed.
 
 | File | SHA-256 |
 |---|---|
-| `paper.pdf` | `8e0112cadaea42d6b39aa843e87026be27eb865b70658f8f4e33599babbe5c1e` |
-| `paper.tex` | `2016896f6355b2136b4a68efcfde7ccda2c3112aaf52b909bbb1f0e99fb2b4b3` |
+| `paper.pdf` | `de4d8bf61c5cef43af833e6273cee1aebb8e717d4284de00e8d9045ecf65c43a` |
+| `paper.tex` | `74cbe63682acf8a168fc9a808a754767859cb60364d8f46569b032909726c156` |
 | `verify_paper.py` | `bd4a2854a7d0cca7e9d899116c7dfdda5ec1b0138b7d97863c82b033dbace57d` |
 | `verification_output.txt` | `8ffca6118980a5e4ababb68ef7770edf42c69e937b5d5430d792def53c1e78f1` |
 | `test_controls.py` | `e3675143b497b1b60c0a5e8a59ed240a5411c36cb10ea7a90cc8750848a30c9c` |
 | `negative_control_output.txt` | `95995a6b974caa8c68c2949c6bf7c4246238685c1f5bcb0bbc33d7109a0cfd66` |
+| `thread_snapshot_2026-07-28.json` | `e2e099869b2bc94e7e17c5691429f97c44f08f52474461cf2cb1729a0d86bf24` |
+| `verify_citation_snapshot.py` | `3dd13c05decb93909d472fddb04b69dcbedaa802c64eb00cc551450547771cec` |
+| `citation_verification_receipt.json` | `1f2e2d168f2366f36e0b45e650c62492b597e3e1e5253e1a8bcbc6978449069c` |
 
 The full release is bound by `MANIFEST.sha256`.
 

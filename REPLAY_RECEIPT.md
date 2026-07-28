@@ -13,6 +13,23 @@
 - **Foundation paper:** public commit `38bb6c2054fd1e231233ee9c1bbd8ebf7b666685` of `ipitchford/degree-difference-affine-slices`
 - **Supplied archive SHA-256:** `eb519d08747e8354862f14eb62da4133e2863198fee8e3f0a9ed3eec49d1e6ea`
 
+## Post-deposition archival addendum
+
+Added after the original replay to record the subsequently published Zenodo
+archive. This is publication metadata, not a new verification replay, and it
+does not change the recorded release checks or assurance class.
+
+- **Published:** `2026-07-28T14:04:46.086672+00:00`
+- **Exact candidate version DOI:** [10.5281/zenodo.21647607](https://doi.org/10.5281/zenodo.21647607)
+- **Concept DOI for all versions:** [10.5281/zenodo.21647606](https://doi.org/10.5281/zenodo.21647606)
+- **Record:** [https://zenodo.org/records/21647607](https://zenodo.org/records/21647607)
+- **Deposited file:** `exotic-affine-spheres-quadratic-cubic-0.1-candidate.zip`
+- **Deposited file SHA-256:** `0f9ccc6d79944d3afc7ac1d6b54338a4eeaa4961c78af1d2c7ac406db4f1ffa0`
+
+This SHA-256 identifies the immutable Zenodo ZIP. It is intentionally distinct
+from the supplied source-archive hash above. Later repository-only DOI metadata
+commits are not contained in the deposited ZIP.
+
 ## Recorded environment
 
 - Python: 3.13.5

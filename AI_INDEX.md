@@ -9,6 +9,23 @@ This index is navigational metadata, not mathematical evidence. Canonical
 repository: `ipitchford/exotic-affine-spheres-quadratic-cubic`; candidate tag:
 `v0.1-candidate`.
 
+## Persistent archival identity
+
+```yaml
+repository: https://github.com/ipitchford/exotic-affine-spheres-quadratic-cubic
+release_status: unrefereed candidate manuscript
+version: 0.1-candidate
+zenodo:
+  record_id: 21647607
+  record_url: https://zenodo.org/records/21647607
+  version_doi: 10.5281/zenodo.21647607
+  concept_doi: 10.5281/zenodo.21647606
+  published_at: "2026-07-28T14:04:46.086672+00:00"
+  archive_file: exotic-affine-spheres-quadratic-cubic-0.1-candidate.zip
+  archive_sha256: 0f9ccc6d79944d3afc7ac1d6b54338a4eeaa4961c78af1d2c7ac406db4f1ffa0
+  scope: exact deposited candidate archive; excludes later repository-only metadata commits
+```
+
 ## Global status
 
 - **Publication class:** unrefereed candidate manuscript.

@@ -4,6 +4,18 @@
 
 **Status: unrefereed candidate mathematical manuscript.**
 
+## Persistent archive
+
+- **Exact candidate version DOI:** [10.5281/zenodo.21647607](https://doi.org/10.5281/zenodo.21647607)
+- **Concept DOI for all versions:** [10.5281/zenodo.21647606](https://doi.org/10.5281/zenodo.21647606)
+- **Zenodo record:** [21647607](https://zenodo.org/records/21647607)
+- **Deposited file:** `exotic-affine-spheres-quadratic-cubic-0.1-candidate.zip`
+- **Deposited file SHA-256:** `0f9ccc6d79944d3afc7ac1d6b54338a4eeaa4961c78af1d2c7ac406db4f1ffa0`
+
+Zenodo published this immutable archive on
+`2026-07-28T14:04:46.086672+00:00`. The DOI metadata was added to the
+repository afterward and does not alter or become part of that deposited ZIP.
+
 This prerelease publishes a candidate sequel on normalised affine slices of
 binary-form factorisation spaces. It is pinned to foundation repository
 `ipitchford/degree-difference-affine-slices` at commit

@@ -2,11 +2,25 @@
 
 # Exotic affine three-spheres and the quadratic–cubic obstruction
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21647606.svg)](https://doi.org/10.5281/zenodo.21647606)
+
 > **Status: unrefereed candidate mathematical manuscript.**
 > The paper presents mathematical arguments plus deterministic exact checks
 > of selected formulae. No independent external reproduction, external human
 > review of the complete manuscript, peer review, end-to-end formalisation,
 > or exhaustive novelty determination is documented.
+
+## Persistent archive
+
+- **Exact candidate version:** [10.5281/zenodo.21647607](https://doi.org/10.5281/zenodo.21647607)
+- **All versions:** [10.5281/zenodo.21647606](https://doi.org/10.5281/zenodo.21647606)
+- **Zenodo record:** [21647607](https://zenodo.org/records/21647607)
+- **Deposited file:** `exotic-affine-spheres-quadratic-cubic-0.1-candidate.zip`
+- **Deposited file SHA-256:** `0f9ccc6d79944d3afc7ac1d6b54338a4eeaa4961c78af1d2c7ac406db4f1ffa0`
+
+The version DOI identifies the exact deposited `0.1-candidate` archive. Later
+repository-only metadata commits, including the commit that adds these DOI
+links, are not part of that immutable ZIP.
 
 This bundle continues the candidate manuscript
 [*The degree-difference principle and affine slices of binary-form

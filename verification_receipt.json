@@ -13,6 +13,20 @@
     "unsafe_paths_or_symlinks": false,
     "supplied_manifest": "passed"
   },
+  "zenodo": {
+    "instance": "https://zenodo.org",
+    "record_id": 21647607,
+    "record_url": "https://zenodo.org/records/21647607",
+    "version_doi": "10.5281/zenodo.21647607",
+    "concept_doi": "10.5281/zenodo.21647606",
+    "published_at": "2026-07-28T14:04:46.086672+00:00",
+    "archive": {
+      "name": "exotic-affine-spheres-quadratic-cubic-0.1-candidate.zip",
+      "sha256": "0f9ccc6d79944d3afc7ac1d6b54338a4eeaa4961c78af1d2c7ac406db4f1ffa0"
+    },
+    "metadata_scope": "Post-deposition archival metadata; the immutable Zenodo ZIP does not include later repository-only DOI metadata commits.",
+    "new_verification_replay": false
+  },
   "foundation_repository": "ipitchford/degree-difference-affine-slices",
   "foundation_commit": "38bb6c2054fd1e231233ee9c1bbd8ebf7b666685",
   "environment": {

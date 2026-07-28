@@ -1,0 +1,1281 @@
+% SPDX-License-Identifier: CC0-1.0
+\documentclass[11pt,reqno]{amsart}
+
+\usepackage[T1]{fontenc}
+\IfFileExists{lmodern.sty}{\usepackage{lmodern}}{}
+\IfFileExists{microtype.sty}{\usepackage{microtype}}{}
+\usepackage[a4paper,margin=28mm]{geometry}
+\usepackage{mathtools}
+\usepackage{amssymb}
+\usepackage{mathrsfs}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,
+  urlcolor=blue!45!black,
+  pdftitle={Exotic affine three-spheres and the quadratic--cubic obstruction in binary-form factorisation spaces},
+  pdfauthor={OpenAI Codex / Anthropic models},
+  pdfsubject={Unrefereed candidate manuscript in affine algebraic geometry},
+  pdfkeywords={binary forms, resultant, affine slice, exotic affine sphere, Hodge--Deligne polynomial, Jacobian map}]{hyperref}
+\usepackage{aliascnt}
+\usepackage[nameinlink,capitalise,noabbrev]{cleveref}
+
+\setlength{\parskip}{2pt}
+\setlist[itemize]{leftmargin=1.5em,itemsep=2pt,topsep=3pt}
+\setlist[enumerate]{leftmargin=1.7em,itemsep=2pt,topsep=3pt}
+
+\newtheorem{theorem}{Theorem}[section]
+\newaliascnt{proposition}{theorem}
+\newtheorem{proposition}[proposition]{Proposition}
+\aliascntresetthe{proposition}
+\newaliascnt{corollary}{theorem}
+\newtheorem{corollary}[corollary]{Corollary}
+\aliascntresetthe{corollary}
+\newaliascnt{lemma}{theorem}
+\newtheorem{lemma}[lemma]{Lemma}
+\aliascntresetthe{lemma}
+\newaliascnt{conjecture}{theorem}
+\newtheorem{conjecture}[conjecture]{Conjecture}
+\aliascntresetthe{conjecture}
+
+\theoremstyle{definition}
+\newaliascnt{definition}{theorem}
+\newtheorem{definition}[definition]{Definition}
+\aliascntresetthe{definition}
+
+\theoremstyle{remark}
+\newaliascnt{remark}{theorem}
+\newtheorem{remark}[remark]{Remark}
+\aliascntresetthe{remark}
+
+\crefname{theorem}{Theorem}{Theorems}
+\crefname{proposition}{Proposition}{Propositions}
+\crefname{corollary}{Corollary}{Corollaries}
+\crefname{lemma}{Lemma}{Lemmas}
+\crefname{conjecture}{Conjecture}{Conjectures}
+\crefname{definition}{Definition}{Definitions}
+\crefname{remark}{Remark}{Remarks}
+
+\newcommand{\A}{\mathbb A}
+\newcommand{\Pj}{\mathbb P}
+\newcommand{\C}{\mathbb C}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Gm}{\mathbb G_m}
+\newcommand{\Ga}{\mathbb G_a}
+\newcommand{\LL}{\mathbb L}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\cS}{\mathcal S}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\KVar}{K_0(\operatorname{Var}_{\C})}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\Span}{\operatorname{Span}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\codim}{\operatorname{codim}}
+\newcommand{\charac}{\operatorname{char}}
+\newcommand{\set}[1]{\left\{#1\right\}}
+\newcommand{\abs}[1]{\left|#1\right|}
+
+\title[Exotic spheres and the quadratic--cubic obstruction]
+{Exotic affine three-spheres and the quadratic--cubic obstruction\\
+in binary-form factorisation spaces}
+\author{OpenAI Codex / Anthropic models}
+\date{27 July 2026}
+\subjclass[2020]{14R05, 14R20, 14R25}
+\keywords{binary forms, resultant, affine slices, exotic affine sphere,
+Hodge--Deligne polynomial, Jacobian map, positive characteristic}
+
+\begin{document}
+
+\begin{abstract}
+We continue the study of normalised affine slices of multiplication maps for
+binary forms begun in \cite{DegreeDifference}.  In bidegree $(1,2)$, the
+transverse slice is shown to be the principal additive bundle
+\[
+ X(4,4,-a^3+a^2b^2-b^3)\longrightarrow \A^2\setminus\{0\}.
+\]
+The de Rham criterion of Dubouloz and Finston distinguishes this threefold
+from $\mathrm{SL}_2(\C)$ although the two share the usual motivic and
+topological invariants.  It is therefore a specific exotic affine
+three-sphere.  Combined with the previously identified tangent and
+osculating slices, this gives the complete varietal trichotomy
+\[
+ \text{exotic affine three-sphere},\qquad \A^3,\qquad
+ \Gm\times\A^2.
+\]
+
+For bidegree $(2,3)$ and every nonzero functional $\ell\in V_5^\vee$, we
+derive an exact Grothendieck-class formula for the normalised slice
+$X_\ell^{2,3}$.  A catalecticant-rank analysis of its Hodge--Deligne
+polynomial then proves that $X_\ell^{2,3}$ is never isomorphic to $\A^5$.
+Thus the linear--quadratic affine-space phenomenon does not persist to its
+first adjacent-degree successor.  Finally, reduction of the tangent slice
+modulo $3$ yields a surjective, noninjective Keller map whose visible
+three-point collision is the Artin--Schreier polynomial $x^3-x$.  Exact
+scripts verify the displayed identities and finite-field point counts, but
+no computation is used as a substitute for the proofs.
+\end{abstract}
+
+\maketitle
+
+\begin{center}
+\small\itshape
+Status: unrefereed candidate manuscript.  Research direction and mediation:
+Ian Pitchford.  Repository maintenance and publication: Ian Pitchford.
+Original manuscript contents are offered under CC0 1.0 to the extent the
+affirmer holds the relevant rights; cited third-party material is excluded.
+\end{center}
+
+\section{Introduction}\label{sec:introduction}
+
+Let $W$ be a two-dimensional complex vector space and put
+$V_d=\Sym^d(W^\vee)$.  Multiplication and the resultant define
+\[
+ \Phi_{r,s}:V_r\times V_s\longrightarrow V_{r+s}\times\A^1,
+ \qquad (A,B)\longmapsto(AB,\Res(A,B)).
+\]
+The preceding candidate manuscript \cite{DegreeDifference} proves the signed
+Jacobian identity
+\[
+ \det D\Phi_{r,s}
+ =(-1)^{s(r+1)}(r-s)\Res(A,B)^2
+\]
+under its stated coefficient and Sylvester conventions.  It then studies the
+normalised slices
+\[
+ X_\ell^{r,s}
+ =\set{(A,B)\in V_r\times V_s:
+       \Res(A,B)=1,\ \ell(AB)=1},
+ \qquad 0\ne\ell\in V_{r+s}^\vee.
+\]
+When $\abs{r-s}=1$, projectivisation identifies this affine variety with the
+complement of the resultant divisor and one multiplication hyperplane in
+$\Pj(V_r)\times\Pj(V_s)$.  The case $(r,s)=(1,2)$ produces the announced
+three-dimensional Keller map.
+
+The first paper classifies the three $\operatorname{PGL}_2$-orbits of cubic
+hyperplanes by their contact with the twisted cubic.  It proves that the
+tangent nonosculating slice is $\A^3$, that the osculating slice is
+$\Gm\times\A^2$, and that the transverse slice has class
+$\LL^3-\LL$ and is not $\A^3$.  It does not identify the transverse
+threefold as an abstract variety.  Our first result supplies that missing
+identification.
+
+\begin{theorem}[Transverse identification]\label{thm:intro-transverse}
+Every transverse normalised linear--quadratic slice is isomorphic to
+\[
+ X(4,4,-a^3+a^2b^2-b^3),
+\]
+the nontrivial $\Ga$-bundle over $\A^2\setminus\{0\}$ represented by the
+\v Cech cocycle
+\[
+ -\frac1{ab^4}+\frac1{a^2b^2}-\frac1{a^4b}.
+\]
+Its total space is an exotic affine three-sphere and is not algebraically
+isomorphic to $\mathrm{SL}_2(\C)$.
+\end{theorem}
+
+The distinction is unusually fine.  All nontrivial additive bundles over the
+punctured affine plane have isomorphic cylinders, trivial algebraic vector
+bundles, and the same differentiable type; many standard invariants are
+therefore blind to the difference \cite{DuboulozFinston}.  The cocycle above
+has no $a^{-1}b^{-1}$ term.  Dubouloz and Finston show that this makes the
+class of a nowhere-vanishing algebraic three-form exact, whereas the
+corresponding class on
+$\mathrm{SL}_2=X(1,1,1)$ is nonzero.  That intrinsic de Rham distinction is
+the decisive invariant.
+
+Our second result answers the first higher adjacent-degree question left open
+in \cite{DegreeDifference}.
+
+\begin{theorem}[Universal quadratic--cubic exclusion]
+\label{thm:intro-23}
+For every nonzero $\ell\in V_5^\vee$,
+\[
+ X_\ell^{2,3}\not\simeq\A^5.
+\]
+More precisely, if $\LL=[\A^1]$ and the reduced degeneracy loci
+$K,D_2,D_1,Z$ are those of \cref{def:loci}, then
+\begin{equation}\label{eq:intro-class}
+ [X_\ell^{2,3}]
+ =\LL^5-\LL^3-\LL^3[K]
+  +\LL([D_2]-[D_1])+\LL^2[Z]
+ \quad\text{in }\KVar.
+\end{equation}
+The compactly supported Hodge--Deligne polynomial of the right-hand side is
+never $(uv)^5$.
+\end{theorem}
+
+The public discussion had already isolated the right experiment.  On 21 July
+2026, Shubhodip Mondal reported informal finite-field point-count evidence
+that the $m=2$ adjacent-degree source was not affine, and David Speyer said he
+did not expect the construction to persist once both factors had degree
+greater than one \cite{SpeyerThread}.  The contribution here is the exact
+class identity \eqref{eq:intro-class} and a proof, over $\C$, for every
+nonzero functional rather than a generic or computational indication.
+
+A final section records a positive-characteristic bifurcation.  The explicit
+linear--quadratic isomorphism of \cite{DegreeDifference} is defined over
+$\Z[1/2]$, so it survives in characteristic $3$, while the pure-cube twisted
+cubic collapses under Frobenius to a line.
+
+\begin{proposition}[Characteristic three]\label{prop:intro-char3}
+Over a field of characteristic $3$, the tangent slice is still $\A^3$.  The
+associated map reduces to
+\begin{equation}\label{eq:intro-char3-map}
+ \overline F(x,y,z)=
+ \bigl((1+xy)^3z+y^2(1+xy),\ y,\ -x-x^3z\bigr)
+\end{equation}
+with $\det D\overline F=1$.  Over $\F_3$,
+\[
+ \overline F(0,0,2)=\overline F(1,0,2)=\overline F(2,0,2)=(2,0,0),
+\]
+and the collision restricts on $y=0,z=2$ to $x\mapsto x^3-x$.
+Over an algebraically closed field of characteristic $3$, the map is
+surjective, étale, and generically of degree $3$.
+\end{proposition}
+
+The characteristic-$3$ result does not contradict the characteristic-coprime
+formulation associated with Adjamagbo, because $3$ divides the generic
+degree.  Huq-Kuruvilla's characteristic-$2$ example has degree $3$ with
+$2\nmid3$ and therefore addresses that stronger formulation
+\cite{Adjamagbo,HuqKuruvilla}.
+
+The paper is organised as follows.  \Cref{sec:preliminaries} fixes the
+projective normalisation and Hodge--Deligne conventions.
+\Cref{sec:transverse} computes the transverse cocycle and applies the
+Dubouloz--Finston criterion.  \Cref{sec:23-setup,sec:class-formula} derive
+\eqref{eq:intro-class}; \cref{sec:hodge-exclusion} proves the universal
+exclusion.  \Cref{sec:char3} treats characteristic $3$ and its finite-field
+corollary.  \Cref{sec:outlook} formulates the next adjacent-degree target.
+The appendices separate exact computational checks from the mathematical
+proofs.
+
+\section{Projective normalisation and Hodge--Deligne bookkeeping}
+\label{sec:preliminaries}
+
+All varieties in \cref{sec:preliminaries,sec:transverse,sec:23-setup,%
+sec:class-formula,sec:hodge-exclusion} are over $\C$.  We use reduced
+structures for all degeneracy loci.  Write $E_c(-;u,v)$ for the compactly
+supported Hodge--Deligne polynomial.  It is additive under decomposition,
+multiplicative under products, and sends $\LL$ to $uv$.
+
+\subsection{The adjacent-degree normalisation}
+
+Let $r,s\ge1$, let $R_0=\Res(A,B)$, and let $h_0=\ell(AB)$.  On projective
+classes, scalar changes satisfy
+\[
+ \Res(\lambda A,\mu B)=\lambda^s\mu^rR_0,
+ \qquad \ell((\lambda A)(\mu B))=\lambda\mu h_0.
+\]
+For $(r,s)=(2,3)$ the two normalisation equations have the unique solution
+\begin{equation}\label{eq:normalizing-scalars}
+ \lambda=\frac{h_0^2}{R_0},
+ \qquad
+ \mu=\frac{R_0}{h_0^3}.
+\end{equation}
+This gives the following special case of the general adjacent-degree result
+from \cite{DegreeDifference}.
+
+\begin{lemma}[Projective-complement model]\label{lem:projective-complement}
+Let $0\ne\ell\in V_5^\vee$.  Projectivisation is an isomorphism
+\[
+ X_\ell^{2,3}\xrightarrow{\sim}
+ U_\ell:=
+ \bigl(\Pj(V_2)\times\Pj(V_3)\bigr)
+ \setminus(\cR\cup\cS_\ell),
+\]
+where
+\[
+ \cR=\set{([A],[B]):\Res(A,B)=0},
+ \qquad
+ \cS_\ell=\set{([A],[B]):\ell(AB)=0}.
+\]
+The inverse is given by \eqref{eq:normalizing-scalars} on any
+representatives $A,B$.
+\end{lemma}
+
+\begin{proof}
+Both $R_0$ and $h_0$ are nonzero on $U_\ell$.  Formula
+\eqref{eq:normalizing-scalars} gives
+$\lambda\mu=h_0^{-1}$ and
+$\lambda^3\mu^2=R_0^{-1}$, so the resulting pair lies in
+$X_\ell^{2,3}$.  Changing representatives changes $\lambda$ and $\mu$
+by the inverse scalars and leaves the normalised pair unchanged.  The two
+constructions are inverse morphisms.
+\end{proof}
+
+\subsection{A leading-term lemma}
+
+The proof of \cref{thm:intro-23} needs only one robust feature of the
+Hodge--Deligne polynomial.
+
+\begin{lemma}[Top diagonal coefficient]\label{lem:top-coefficient}
+Let $Y$ be a reduced complex variety of dimension at most $d$.  The
+coefficient of $u^dv^d$ in $E_c(Y;u,v)$ equals the number of irreducible
+components of $Y$ of dimension $d$.  In particular it is zero when
+$\dim Y<d$.
+\end{lemma}
+
+\begin{proof}
+For every $d$-dimensional irreducible component choose a dense smooth open
+subset disjoint from the other components.  Its compactly supported
+cohomology has top Hodge term $u^dv^d$ with coefficient one.  Removing these
+opens leaves a variety of dimension below $d$.  Additivity gives the claim;
+see, for example, the standard construction of the Hodge--Deligne polynomial
+in \cite{PetersSteenbrink}.
+\end{proof}
+
+\section{The transverse cubic slice as an exotic affine three-sphere}
+\label{sec:transverse}
+
+The twisted cubic in $\Pj(V_3)$ is
+\[
+ \Gamma=\set{[M^3]:[M]\in\Pj(V_1)}.
+\]
+A transverse hyperplane meets $\Gamma$ in three distinct points.  Since
+$\operatorname{PGL}_2$ is triply transitive on $\Pj^1$, all such
+hyperplanes, and hence all transverse normalised slices, are isomorphic
+under the natural change-of-variable action and rescaling of $\ell$.
+We therefore choose the representative for which
+\[
+ L=aX+bY,
+ \qquad Q=cX^2+dXY+eY^2,
+ \qquad \ell(LQ)=ac+be.
+\]
+The hyperplane section on $\Gamma$ is $a^3+b^3=0$, which has three distinct
+zeros over $\C$.  The normalised slice is
+\begin{equation}\label{eq:T-definition}
+ T=\set{(a,b,c,d,e)\in\A^5:
+ a^2e-abd+b^2c=1,\ ac+be=1}.
+\end{equation}
+
+\subsection{The additive torsor}
+
+Let $\A^2_*=\A^2\setminus\{(0,0)\}$.
+
+\begin{proposition}\label{prop:T-torsor}
+Projection to $(a,b)$ defines a nontrivial principal $\Ga$-bundle
+\[
+ \rho:T\longrightarrow\A^2_*.
+\]
+The global additive action is translation in the direction
+\begin{equation}\label{eq:fibre-direction}
+ v=(-ab^2,\ a^3-b^3,\ a^2b)
+\end{equation}
+in the coordinates $(c,d,e)$.
+\end{proposition}
+
+\begin{proof}
+The coefficient matrix of the two affine-linear equations in $(c,d,e)$ is
+\[
+ \begin{pmatrix}
+ b^2&-ab&a^2\\
+ a&0&b
+ \end{pmatrix}.
+\]
+Its $2\times2$ minors are
+\[
+ a^2b,\qquad b^3-a^3,\qquad -ab^2.
+\]
+They have no common zero on $\A^2_*$.  The equations are therefore
+independent on every fibre, which is an affine line.  The vector
+\eqref{eq:fibre-direction} lies in their common homogeneous kernel and is
+nonzero at every point of $\A^2_*$.  Consequently
+\[
+ \tau\cdot(a,b,c,d,e)
+ =(a,b,c,d,e)+\tau(0,0,-ab^2,a^3-b^3,a^2b)
+\]
+defines a free $\Ga$-action transitive on each fibre.
+
+The cocycle calculated below has nonzero reduced part, so the torsor is
+nontrivial.
+\end{proof}
+
+On the standard cover $D(a)\cup D(b)$ of $\A^2_*$, define sections, written
+in the $(c,d,e)$ coordinates, by
+\begin{align}
+ s_a&=\left(
+ \frac{a^3-ab+b^3}{a^4},
+ -\frac{(a-b^2)b^2}{a^5},
+ \frac{a-b^2}{a^3}\right),
+ \label{eq:section-a}\\
+ s_b&=\left(
+ \frac{b-a^2}{b^3},
+ -\frac{(b-a^2)a^2}{b^5},
+ \frac{b^3-ab+a^3}{b^4}\right).
+ \label{eq:section-b}
+\end{align}
+Direct substitution gives both defining equations of $T$.  On
+$D(ab)$ their difference is $s_b-s_a=t(a,b)v$, where
+\begin{equation}\label{eq:raw-transition}
+ t(a,b)=
+ \frac{a^6-a^4b+a^3b^3-ab^4+b^6}{a^5b^5}.
+\end{equation}
+The first and last Laurent monomials in \eqref{eq:raw-transition} are
+regular on one of the two charts.  Changing the local sections removes
+them and leaves the reduced class
+\begin{equation}\label{eq:reduced-cocycle}
+ [t]
+ =-\frac1{ab^4}+\frac1{a^2b^2}-\frac1{a^4b}
+ =\frac{-a^3+a^2b^2-b^3}{a^4b^4}
+ \in H^1(\A^2_*,\OO).
+\end{equation}
+
+Dubouloz and Finston denote by $X(m,n,p)$ the total space represented by
+$x^{-m}y^{-n}p(x,y)$, with $p$ divisible by neither coordinate and with
+partial degrees below $m$ and $n$ \cite[Example~1.3]{DuboulozFinston}.
+The numerator
+\[
+ p(a,b)=-a^3+a^2b^2-b^3
+\]
+is divisible by neither $a$ nor $b$, satisfies
+$\deg_a p,\deg_b p<4$, and has total degree $4<6=4+4-2$.
+Thus \eqref{eq:reduced-cocycle} proves the first assertion of the next
+theorem.
+
+\begin{theorem}\label{thm:T-exotic}
+There is an isomorphism of principal additive bundles
+\[
+ T\simeq X(4,4,-a^3+a^2b^2-b^3).
+\]
+As an abstract algebraic variety,
+\[
+ T\not\simeq\mathrm{SL}_2(\C).
+\]
+Nevertheless, $T$ is diffeomorphic to the usual complex affine
+three-sphere and has the real sphere $S^3$ as a strong deformation
+retract.
+\end{theorem}
+
+\begin{proof}
+The bundle identification is exactly \eqref{eq:reduced-cocycle}.
+The standard affine three-sphere
+\[
+ \mathrm{SL}_2(\C)=\set{xv-yu=1}
+\]
+is $X(1,1,1)$; its cocycle is $(ab)^{-1}$.  Dubouloz and Finston's
+nonisomorphy theorem applies to the general normal form above, not merely
+the homogeneous subclass.  In their de Rham formulation, the class of a
+nowhere-vanishing algebraic three-form is nonzero precisely when the reduced
+cocycle contains a nonzero $a^{-1}b^{-1}$ term.  The cocycle of $T$ has
+support
+\[
+ (1,4),\qquad(2,2),\qquad(4,1)
+\]
+in the negative exponents and contains no $(1,1)$ term, whereas the cocycle
+of $\mathrm{SL}_2$ consists of that term.  Equivalently, the numerator of
+$T$ has degree below $4+4-2$, while the numerator of $X(1,1,1)$ has the
+maximum possible degree $0=1+1-2$.  Theorem~2.5 of
+\cite{DuboulozFinston} therefore gives the algebraic nonisomorphism.
+
+Every algebraic $\A^1$-bundle over $\A^2_*$ is trivial in the differentiable
+category \cite[\S1.1]{DuboulozFinston}.  Hence $T$ is diffeomorphic to
+$\A^2_*\times\C$, which has $S^3$ as a strong deformation retract.  This is
+also the differentiable type of $\mathrm{SL}_2(\C)$.
+\end{proof}
+
+\begin{corollary}[Complete cubic trichotomy]\label{cor:cubic-trichotomy}
+The normalised linear--quadratic slice attached to a cubic hyperplane has
+one of the following three isomorphism types:
+\[
+\begin{array}{c@{\qquad}c}
+\toprule
+\text{contact with the twisted cubic}&\text{slice}\\
+\midrule
+(1,1,1)\text{ transverse}&
+X(4,4,-a^3+a^2b^2-b^3)\\
+(2,1)\text{ tangent, nonosculating}&\A^3\\
+(3)\text{ osculating}&\Gm\times\A^2\\
+\bottomrule
+\end{array}
+\]
+The transverse entry is an exotic affine three-sphere.
+\end{corollary}
+
+\begin{proof}
+The transverse case is \cref{thm:T-exotic}.  The tangent and osculating
+identifications are proved in \cite{DegreeDifference}.
+\end{proof}
+
+\begin{remark}[Why the initial $\mathrm{SL}_2$ guess fails]
+\label{rem:blind-invariants}
+The transverse slice and $\mathrm{SL}_2$ both have class
+$\LL^3-\LL$, compactly supported Euler characteristic zero, and the same
+smooth homotopy type.  More broadly, Dubouloz and Finston show that cylinders
+over all nontrivial additive bundles on $\A^2_*$ are algebraically
+isomorphic, that their algebraic vector bundles are trivial, and that
+familiar stable invariants cannot separate them \cite[\S1.3]{DuboulozFinston}.
+The explicit cocycle is therefore essential: it exposes a de Rham invariant
+that the coarser comparisons necessarily miss.
+\end{remark}
+
+\section{The quadratic--cubic slice and its degeneracy loci}
+\label{sec:23-setup}
+
+Fix $0\ne\ell\in V_5^\vee$ and write
+\[
+ X_\ell=X_\ell^{2,3}
+ =\set{(A,B)\in V_2\times V_3:
+       \Res(A,B)=1,\ \ell(AB)=1}.
+\]
+By \cref{lem:projective-complement}, $X_\ell$ is a smooth affine fivefold
+isomorphic to the open set $U_\ell$ in
+$\Pj(V_2)\times\Pj(V_3)$.
+Indeed, the degree-difference determinant is nonzero on
+$\Res(A,B)=1$, so $\Phi_{2,3}$ is étale there; the slice is the inverse
+image of a smooth affine coordinate plane.
+
+\begin{definition}\label{def:loci}
+The catalecticant attached to $\ell$ is
+\[
+ C_\ell:V_2\longrightarrow V_3^\vee,
+ \qquad
+ A\longmapsto\bigl(B\mapsto\ell(AB)\bigr).
+\]
+Define the following reduced projective loci:
+\begin{align*}
+ K&=\Pj(\ker C_\ell)\subset\Pj(V_2),\\
+ D_2&=\set{[A]\in\Pj(V_2):\ell(A^2V_1)=0},\\
+ D_1&=\set{([P],[Q])\in\Pj(V_1)^2:
+               \ell(P^2Q^2V_1)=0},\\
+ Z&=\set{([P],[Q])\in\Pj(V_1)^2:
+               \ell(P^2QV_2)=0}.
+\end{align*}
+Here an equality such as $\ell(A^2V_1)=0$ means that the functional
+vanishes on the entire indicated subspace.
+\end{definition}
+
+The multiplication map
+\[
+ \mu:\Pj(V_1)\times\Pj(V_1)\longrightarrow\Pj(V_2),
+ \qquad([P],[Q])\longmapsto[PQ]
+\]
+is finite, and
+\[
+ D_1=\mu^{-1}(D_2),\qquad Z\subseteq D_1.
+\]
+The locus $K$ records where the multiplication hyperplane fills a whole
+$\Pj(V_3)$ fibre.  The other three loci record the successive degeneracies
+of that hyperplane along the greatest-common-divisor strata of the
+resultant divisor.
+
+\section{Boundary stratification and the Grothendieck class}
+\label{sec:class-formula}
+
+Write $\Pj^i=[\Pj^i]$ temporarily inside class calculations.
+We derive \eqref{eq:intro-class} by computing $[\cS_\ell]$, $[\cR]$, and
+$[\cR\cap\cS_\ell]$ separately.
+
+\subsection{The multiplication hyperplane}
+
+\begin{lemma}\label{lem:S-class}
+One has
+\[
+ [\cS_\ell]=[\Pj^2]^2+\LL^3[K].
+\]
+\end{lemma}
+
+\begin{proof}
+Over $[A]\notin K$, the equation $\ell(AB)=0$ cuts a hyperplane
+$\Pj^2\subset\Pj(V_3)=\Pj^3$.  Over $K$ it vanishes identically and the
+fibre is $\Pj^3$.  Thus
+\[
+ [\cS_\ell]
+ =([\Pj^2]-[K])[\Pj^2]+[K][\Pj^3]
+ =[\Pj^2]^2+([\Pj^3]-[\Pj^2])[K],
+\]
+and $[\Pj^3]-[\Pj^2]=\LL^3$.
+\end{proof}
+
+\subsection{The resultant divisor}
+
+A pair $([A],[B])\in\cR$ has greatest common divisor of degree one or two.
+Let $\cR^{(i)}$ denote the locus where that degree is $i$.
+
+\begin{lemma}\label{lem:R-strata}
+There are isomorphisms
+\begin{align*}
+ \cR^{(2)}&\simeq\Pj(V_2)\times\Pj(V_1),\\
+ \cR^{(1)}&\simeq
+ \Pj(V_1)\times
+ \bigl((\Pj(V_1)\times\Pj(V_2))\setminus\cR_{1,2}\bigr),
+\end{align*}
+where $\cR_{1,2}$ is the linear--quadratic resultant divisor.  Consequently
+\begin{equation}\label{eq:R-class}
+ [\cR]
+ =\LL^2[\Pj^1]^2+[\Pj^2][\Pj^1].
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+On $\cR^{(2)}$, write $B=AQ$ with $[A]\in\Pj(V_2)$ and
+$[Q]\in\Pj(V_1)$; the factorization is unique.
+
+On $\cR^{(1)}$, write
+\[
+ A=PQ,\qquad B=PB',
+\]
+where $[P],[Q]\in\Pj(V_1)$, $[B']\in\Pj(V_2)$, and
+$\gcd(Q,B')=1$.  The elementary identity
+\[
+ \gcd(PQ,PB')=P\,\gcd(Q,B')
+\]
+shows that this condition is exactly the degree-one stratum, including the
+individual cases $P=Q$ and $P\mid B'$.  The inverse is regular, not merely
+set-theoretic.  On this stratum the degree-one subresultant of $A$ and $B$
+is nonzero and proportional to their common factor; its two coefficients
+therefore define the morphism $([A],[B])\mapsto[P]\in\Pj(V_1)$.  After
+$[P]$ is fixed, multiplication identifies $V_1$ with the rank-two subbundle
+$PV_1\subset V_2$ and $V_2$ with the rank-three subbundle
+$PV_2\subset V_3$.  On standard coefficient charts these bundle
+identifications are ordinary polynomial division by a linear form, so the
+residual classes $[Q]=[A/P]$ and $[B']=[B/P]$ also vary regularly.  This
+constructs the regular inverse and proves the stated isomorphism.
+
+The divisor $\cR_{1,2}$ is isomorphic to $\Pj^1\times\Pj^1$, since a
+quadratic divisible by a fixed linear form has one residual linear factor.
+Therefore
+\[
+ [\Pj^1\times\Pj^2]-[\cR_{1,2}]
+ =(1+\LL)(1+\LL+\LL^2)-(1+\LL)^2
+ =\LL^2(1+\LL).
+\]
+Multiplication by the outer $[\Pj^1]$ yields
+$[\cR^{(1)}]=\LL^2[\Pj^1]^2$, while
+$[\cR^{(2)}]=[\Pj^2][\Pj^1]$.
+\end{proof}
+
+\subsection{Intersection with the hyperplane}
+
+\begin{lemma}\label{lem:intersection-class}
+The two gcd strata contribute
+\begin{align}
+ [\cR^{(2)}\cap\cS_\ell]
+ &= [\Pj^2]+\LL[D_2],
+ \label{eq:gcd2-intersection}\\
+ [\cR^{(1)}\cap\cS_\ell]
+ &=\LL\bigl([\Pj^1]^2-[D_1]\bigr)+\LL^2[Z].
+ \label{eq:gcd1-intersection}
+\end{align}
+\end{lemma}
+
+\begin{proof}
+On $\cR^{(2)}$, write $B=AQ$.  For fixed $[A]\in\Pj(V_2)$, the equation
+\[
+ \ell(A^2Q)=0
+\]
+is one point in the $\Pj(V_1)$ fibre unless it vanishes identically.  It
+vanishes identically precisely on $D_2$, where the whole fibre occurs.  This
+gives
+\[
+ ([\Pj^2]-[D_2])\cdot1+[D_2][\Pj^1]
+ =[\Pj^2]+\LL[D_2].
+\]
+
+For the degree-one stratum, fix the common factor $P$ and the residual
+linear factor $Q$ of $A$.  The remaining quadratic $B'$ ranges over
+\[
+ \Pj(V_2)\setminus\cL_Q,
+ \qquad
+ \cL_Q=\Pj(QV_1),
+\]
+the complement of the line of quadratics divisible by $Q$.  Let
+\[
+ \Lambda_{P,Q}=\set{[B']:\ell(P^2QB')=0}.
+\]
+There are three cases.
+
+If $([P],[Q])\notin D_1$, then $\Lambda_{P,Q}$ is a line distinct from
+$\cL_Q$; removing their unique intersection leaves $\A^1$, of class
+$\LL$.  If $([P],[Q])\in D_1\setminus Z$, then the functional is nonzero
+but vanishes on $QV_1$, so $\Lambda_{P,Q}=\cL_Q$ and the intersection with
+its complement is empty.  Finally, on $Z$ the functional is zero on all of
+$V_2$, so the fibre is $\Pj^2\setminus\Pj^1\simeq\A^2$, of class
+$\LL^2$.
+
+These fibre classes globalise on the indicated strata.  Over the complement
+of $D_1$, the hyperplanes $\Lambda_{P,Q}$ form a $\Pj^1$-bundle and their
+intersection with the hyperplane subbundle
+$\cL_Q=\Pj(QV_1)$ is a section; the complement is therefore a
+Zariski-locally trivial $\A^1$-bundle.  The family is empty over
+$D_1\setminus Z$.  Over $Z$, the complements
+$\Pj(V_2)\setminus\Pj(QV_1)$ form a Zariski-locally trivial
+$\A^2$-bundle.  Additivity and multiplicativity in $\KVar$ now give
+\eqref{eq:gcd1-intersection}.
+\end{proof}
+
+\begin{theorem}[Class formula]\label{thm:class-formula}
+For every nonzero $\ell\in V_5^\vee$,
+\[
+ [X_\ell^{2,3}]
+ =\LL^5-\LL^3-\LL^3[K]
+  +\LL([D_2]-[D_1])+\LL^2[Z].
+\]
+\end{theorem}
+
+\begin{proof}
+By \cref{lem:projective-complement}, inclusion--exclusion gives
+\[
+ [X_\ell]
+ =[\Pj^2][\Pj^3]-[\cR]-[\cS_\ell]
+  +[\cR\cap\cS_\ell].
+\]
+Substitute \cref{lem:S-class,lem:R-strata,lem:intersection-class} and use
+$[\Pj^j]=1+\LL+\cdots+\LL^j$.  The terms independent of
+$K,D_2,D_1,Z$ simplify to $\LL^5-\LL^3$, leaving the displayed formula.
+\end{proof}
+
+\section{The Hodge--Deligne obstruction}
+\label{sec:hodge-exclusion}
+
+We now show that the correction terms in \cref{thm:class-formula} can never
+cancel the indicated high-degree defect.
+
+\subsection{Dimension bounds}
+
+\begin{lemma}\label{lem:D-dimensions}
+For $0\ne\ell\in V_5^\vee$,
+\[
+ \dim D_2\le1,
+ \qquad
+ \dim D_1\le1.
+\]
+\end{lemma}
+
+\begin{proof}
+The condition defining $D_2$ is the simultaneous vanishing of the two
+quadrics
+\[
+ A\longmapsto\ell(A^2X),
+ \qquad
+ A\longmapsto\ell(A^2Y)
+\]
+on $\Pj(V_2)$.  If both vanished identically, polarization in $A$ would
+give
+\[
+ \ell(A_1A_2L)=0
+ \quad\text{for all }A_1,A_2\in V_2,\ L\in V_1.
+\]
+The products $V_2V_2V_1$ span $V_5$, forcing $\ell=0$.  Thus $D_2$ is a
+proper closed subset of $\Pj^2$ and has dimension at most one.  Since
+$D_1=\mu^{-1}(D_2)$ under the finite map
+$\mu:\Pj^1\times\Pj^1\to\Pj^2$, the same bound holds for $D_1$.
+\end{proof}
+
+The transpose catalecticant is
+\[
+ C_\ell^t:V_3\longrightarrow V_2^\vee,
+ \qquad
+ B\longmapsto(A\mapsto\ell(AB)).
+\]
+Consider
+\begin{equation}\label{eq:nu-map}
+ \nu:\Pj(V_1)\times\Pj(V_1)\longrightarrow\Pj(V_3),
+ \qquad([P],[Q])\longmapsto[P^2Q].
+\end{equation}
+Its image is the tangent developable $\tau(\Gamma)$ of the twisted cubic,
+equivalently the discriminant surface of binary cubics with a multiple root.
+
+\begin{lemma}\label{lem:nu-normalisation}
+The map $\nu$ is finite and globally injective, hence is the normalisation
+of $\tau(\Gamma)$.  Moreover
+\[
+ Z=\nu^{-1}\bigl(\Pj(\ker C_\ell^t)\bigr).
+\]
+\end{lemma}
+
+\begin{proof}
+A cubic $P^2Q$ determines its double root $P$ and its residual root $Q$;
+when $P=Q$, the triple root again determines the unique pair.  Thus $\nu$
+is injective on closed points.  It is projective and quasi-finite, hence
+finite.  Since the source is normal and the map is finite and birational
+onto its image, it is the normalisation.
+
+Finally, $([P],[Q])\in Z$ exactly when
+$\ell(P^2QA)=0$ for every $A\in V_2$, equivalently when
+$P^2Q\in\ker C_\ell^t$.
+\end{proof}
+
+The multiplication map $V_2\otimes V_3\to V_5$ is surjective.  Hence
+$C_\ell=0$ would imply $\ell=0$, and
+\[
+ r:=\rank C_\ell\in\{1,2,3\}.
+\]
+The projective kernel of $C_\ell^t$ is respectively a plane, a line, or a
+point.
+
+\subsection{Rank-by-rank exclusion}
+
+\begin{theorem}\label{thm:universal-exclusion}
+For every $0\ne\ell\in V_5^\vee$,
+\[
+ E_c(X_\ell^{2,3};u,v)\ne(uv)^5.
+\]
+Consequently $X_\ell^{2,3}\not\simeq\A^5$.
+\end{theorem}
+
+\begin{proof}
+Apply $E_c$ to \cref{thm:class-formula}.  By
+\cref{lem:D-dimensions}, the term
+$(uv)(E_c(D_2)-E_c(D_1))$ has no monomial $u^jv^j$ with $j\ge3$.
+We analyse the remaining high terms according to
+$r=\rank C_\ell$.
+
+\smallskip
+\noindent\emph{Rank $3$.}
+Here $K=\varnothing$ and $\Pj(\ker C_\ell^t)$ is a point.  Since $\nu$ is
+finite, $Z$ is finite.  Thus $(uv)^2E_c(Z)$ has diagonal degree at most two,
+and the coefficient of $u^3v^3$ is the uncancelled coefficient $-1$ from
+$-\LL^3$.
+
+\smallskip
+\noindent\emph{Rank $2$.}
+Now $K$ is one point and $\Pj(\ker C_\ell^t)$ is a line $M$.  If
+$M\not\subset\tau(\Gamma)$, then $Z$ is finite and the coefficient of
+$u^3v^3$ is $-2$, one contribution from each of
+$-\LL^3$ and $-\LL^3[K]$.
+
+Suppose instead that $M\subset\tau(\Gamma)$.  The finite inverse image
+$\nu^{-1}(M)\to M$ is surjective.  Global injectivity of $\nu$ implies that
+its reduced source has exactly one one-dimensional irreducible component;
+indeed two dominant components or any extra reduced point would give two
+preimages of some point of $M$.  By \cref{lem:top-coefficient}, the
+coefficient of $uv$ in $E_c(Z)$ is therefore one.  The term
+$(uv)^2E_c(Z)$ cancels one of the two negative $u^3v^3$ contributions,
+leaving coefficient $-1$.
+
+\smallskip
+\noindent\emph{Rank $1$.}
+Here $K\simeq\Pj^1$, so
+\[
+ -(uv)^3E_c(K)=-(uv)^3-(uv)^4.
+\]
+The projective kernel of $C_\ell^t$ is a plane.  It cannot contain the
+whole tangent developable, because that surface contains the nondegenerate
+twisted cubic and therefore spans $\Pj^3$.  Thus $\dim Z\le1$, and
+$(uv)^2E_c(Z)$ has diagonal degree at most three.  The coefficient of
+$u^4v^4$ remains $-1$.
+
+In every rank, the Hodge--Deligne polynomial differs from $(uv)^5$, the
+polynomial of $\A^5$.
+\end{proof}
+
+The argument can be summarized by the following diagnostic table.  The
+listed coefficient cannot be changed by $D_1$ or $D_2$.
+\[
+\begin{array}{c@{\quad}c@{\quad}c@{\quad}c}
+\toprule
+r&K&Z&\text{nonzero diagnostic coefficient}\\
+\midrule
+3&\varnothing&\text{finite}&[u^3v^3]=-1\\
+2&\text{point}&\text{finite}&[u^3v^3]=-2\\
+2&\text{point}&\text{one curve component}&[u^3v^3]=-1\\
+1&\Pj^1&\dim Z\le1&[u^4v^4]=-1\\
+\bottomrule
+\end{array}
+\]
+
+\subsection{A concrete generic functional}
+
+\begin{proposition}\label{prop:generic-witness}
+In the coefficient basis dual to
+$X^5,X^4Y,\ldots,Y^5$, take
+\[
+ \ell=(1,-3,-4,2,0,4).
+\]
+Then $\rank C_\ell=3$, $K=Z=\varnothing$, $D_2$ consists of four reduced
+points, and $D_1$ consists of eight reduced points.  Hence
+\[
+ [X_\ell^{2,3}]=\LL^5-\LL^3-4\LL.
+\]
+\end{proposition}
+
+\begin{proof}
+The catalecticant is the $4\times3$ Hankel matrix
+\[
+ \begin{pmatrix}
+ 1&-3&-4\\
+ -3&-4&2\\
+ -4&2&0\\
+ 2&0&4
+ \end{pmatrix},
+\]
+which has rank three.  If $A=uX^2+vXY+wY^2$, the two equations of $D_2$ are
+\begin{align*}
+ u^2-6uv-8uw-4v^2+4vw&=0,\\
+ -3u^2-8uv+4uw+2v^2+4w^2&=0.
+\end{align*}
+There is no solution on $u=0$.  On $u=1$, eliminating $w$ gives
+\[
+ 12(8v^4+56v^2-48v-13),
+\]
+whose discriminant is nonzero; the Jacobian criterion gives four reduced
+points.  Pullback under the finite ordered-root map gives the two equations
+of $D_1$; eliminating one affine root coordinate yields the squarefree
+degree-eight polynomial
+\[
+ 12(32b^8+288b^6-544b^5-468b^4-412b^2-24b-87).
+\]
+The three equations defining $Z$ generate the unit ideal in each of the four
+standard affine charts of $\Pj^1\times\Pj^1$.  These exact eliminations are
+also replayed by the accompanying verifier.  Substitution into
+\cref{thm:class-formula} gives the class.
+\end{proof}
+
+\begin{remark}[Finite-field audit]\label{rem:finite-field-audit}
+The script exhausts every projective quintic functional over
+$\F_q$ for $q=2,3,5,7$ and checks the point-count realisation of
+\cref{thm:class-formula}.  Across $23{,}941$ functionals there is no formula
+mismatch, and none of the resulting point counts equals $q^5$.  For the
+functional of \cref{prop:generic-witness}, an additional out-of-sample check
+over $\F_{11}$ gives
+\[
+ \#X_\ell(\F_{11})=159{,}720=11^5-11^3,
+\]
+with $\#K=\#Z=0$ and $\#D_2=\#D_1=2$ over that field.  These counts audit
+the stratification but are not used in \cref{thm:universal-exclusion}.
+\end{remark}
+
+\section{Characteristic three: Frobenius collapse and Artin--Schreier fibres}
+\label{sec:char3}
+
+The tangent nonosculating slice and its polynomial coordinates in
+\cite{DegreeDifference} are defined over $\Z[1/2]$.  In those coordinates
+the characteristic-zero map is
+\begin{align*}
+ F_1&=(1+xy)^3z+y^2(1+xy)(4+3xy),\\
+ F_2&=y+3x(1+xy)^2z+3xy^2(4+3xy),\\
+ F_3&=2x-3x^2y-x^3z,
+\end{align*}
+with determinant $-2$.  Reducing modulo $3$ gives
+\begin{align}
+ \overline F_1&=(1+xy)^3z+y^2(1+xy)
+ =x^3y^3z+xy^3+y^2+z,
+ \label{eq:char3-F1}\\
+ \overline F_2&=y,
+ \label{eq:char3-F2}\\
+ \overline F_3&=-x-x^3z.
+ \label{eq:char3-F3}
+\end{align}
+
+\begin{proposition}\label{prop:char3-map}
+Let $k$ have characteristic $3$.  The map
+$\overline F:\A_k^3\to\A_k^3$ defined by
+\eqref{eq:char3-F1}--\eqref{eq:char3-F3} satisfies
+\[
+ \det D\overline F=1.
+\]
+Over $\F_3$, the three points $(0,0,2),(1,0,2),(2,0,2)$ have the common
+image $(2,0,0)$.
+\end{proposition}
+
+\begin{proof}
+The integral determinant identity $\det DF=-2$ reduces to $1$ modulo $3$;
+direct differentiation gives the same result.  On the plane $y=0,z=2$,
+\[
+ \overline F(x,0,2)=(2,0,x^3-x).
+\]
+The Artin--Schreier polynomial $x^3-x$ vanishes on all three elements of
+$\F_3$.
+\end{proof}
+
+The source remains $\A^3$, but the geometry that organises the cubic contact
+orbits changes.  In characteristic $3$,
+\[
+ (uX+vY)^3=u^3X^3+v^3Y^3.
+\]
+Thus the pure-cube Veronese map factors through Frobenius and has line image
+\[
+ \Pj\Span\{X^3,Y^3\}\subset\Pj(V_3),
+\]
+rather than a twisted cubic.
+
+The tangent target used in \cite{DegreeDifference} is the affine hyperplane
+\begin{equation}\label{eq:tangent-target}
+ H_{\mathrm{tan}}
+ =\set{UX^3+X^2Y+VXY^2+WY^3:U,V,W\in k}.
+\end{equation}
+It contains no pure cube because the coefficient of $X^2Y$ is one.
+
+\begin{theorem}\label{thm:char3-surjective}
+Over an algebraically closed field $k$ of characteristic $3$, the map
+\[
+ \overline F:\A_k^3\longrightarrow H_{\mathrm{tan}}\simeq\A_k^3
+\]
+is surjective, étale, noninjective, and generically of degree three.
+\end{theorem}
+
+\begin{proof}
+The marked-root model from \cite{DegreeDifference} identifies a fibre over a
+binary cubic $C$ with its simple roots: a factorisation $C=LB$ with
+$\Res(L,B)\ne0$ marks the simple root defined by $L$, and the two
+normalising scalar equations have a unique solution because the factor
+degrees differ by one.  This description is characteristic-free here.  A
+cubic over an algebraically closed field has no simple root exactly when it
+is the cube of a linear form.  No member of
+\eqref{eq:tangent-target} is such a cube, so every target cubic has a simple
+root and the map is surjective.  A general cubic has three distinct roots,
+so the generic degree is three.  The determinant in
+\cref{prop:char3-map} makes the map étale, while the displayed collision
+proves noninjectivity.
+\end{proof}
+
+\begin{remark}[Relation to positive-characteristic formulations]
+The generic function-field degree is $3$, equal to the characteristic, so
+this example lies outside the characteristic-coprime hypothesis in
+Adjamagbo's formulation \cite{Adjamagbo}.  Huq-Kuruvilla constructs a
+characteristic-$2$ Keller map of degree $3$ and recovers it systematically
+from a normalised linear--quadratic factorisation; because $2\nmid3$, that
+example refutes the stronger separable formulation \cite{HuqKuruvilla}.
+\end{remark}
+
+\subsection{A finite-field first moment}
+
+Let $q$ be odd and define
+\[
+ C_{U,V,W}=UX^3+X^2Y+VXY^2+WY^3
+ \qquad(U,V,W\in\F_q).
+\]
+The integral tangent-slice isomorphism is defined over $\Z[1/2]$, so
+$X(\F_q)$ has exactly $q^3$ points.  Marking a rational simple root gives a
+bijection with those points.
+
+\begin{corollary}\label{cor:simple-root-moment}
+For every odd prime power $q$,
+\[
+ \sum_{U,V,W\in\F_q}
+ \#\set{\Pj^1(\F_q)\text{-rational simple roots of }C_{U,V,W}}
+ =q^3.
+\]
+If $N_i$ denotes the number of cubics in the family with $i$ rational simple
+roots, then only $i=0,1,3$ occur and
+\[
+ N_0=2N_3.
+\]
+\end{corollary}
+
+\begin{proof}
+Count the $\F_q$-points of the marked-simple-root source in the two ways
+stated above.  A cubic over $\F_q$ with two distinct rational roots has a
+third rational root, so the number of rational simple roots is $0$, $1$, or
+$3$.  The identities
+\[
+ N_0+N_1+N_3=q^3,
+ \qquad
+ N_1+3N_3=q^3
+\]
+then give $N_0=2N_3$.
+\end{proof}
+
+\section{The next adjacent degrees}\label{sec:outlook}
+
+The formula of \cref{thm:class-formula} suggests a structured programme for
+higher adjacent pairs.  For
+\[
+ X_\ell^{m,m+1}
+ =\set{(A,B)\in V_m\times V_{m+1}:
+ \Res(A,B)=1,\ \ell(AB)=1},
+\]
+one should stratify the resultant divisor by $\deg\gcd(A,B)$, express the
+hyperplane degeneracies through catalecticant kernels, and compare the
+highest surviving Hodge--Deligne coefficients before invoking subtler
+affine invariants.
+
+\begin{conjecture}\label{conj:adjacent}
+For every $m\ge2$ and every nonzero
+$\ell\in V_{2m+1}^\vee$,
+\[
+ X_\ell^{m,m+1}\not\simeq\A^{2m+1}.
+\]
+\end{conjecture}
+
+The case $m=2$ is \cref{thm:universal-exclusion}.  The next computationally
+and geometrically meaningful target is $(m,m+1)=(3,4)$.  Its resultant has
+three gcd strata, so the analogue of \cref{def:loci} will involve a short
+hierarchy of catalecticants and multiple-root varieties.  An automated
+pipeline should compute, for every rank and orbit stratum:
+
+\begin{enumerate}
+ \item the class of each gcd stratum;
+ \item the hyperplane-degeneracy loci and their dimensions;
+ \item the resulting class and Hodge--Deligne polynomial;
+ \item finite-field point-count identities as separate audits; and
+ \item only for surviving cases, units, divisor class groups,
+       Makar--Limanov invariants, or Derksen invariants.
+\end{enumerate}
+
+This architecture is narrower and more informative than an unrestricted
+search over compactifications.  It asks the software to enumerate the
+geometry already forced by binary-form multiplication.
+
+The two-factor mechanism cannot itself reach dimension two.  The source
+dimension is $r+s$, so $r+s=2$ forces $r=s=1$.  The degree-difference
+Jacobian identity then contains the factor $r-s=0$ and the multiplication--
+resultant map is everywhere singular.  Any two-dimensional construction
+must therefore use a genuinely different architecture.  Shaska's work on
+graded Keller maps provides a complementary rigidity result for equivariant
+maps in dimension two \cite{Shaska}.
+
+\section{Provenance, priority boundary, and assurance}\label{sec:provenance}
+
+This manuscript is a model-generated, unrefereed candidate.  Ian Pitchford
+set the research direction, mediated the cross-model work, and maintains the
+publication artefacts.  The manuscript attribution follows the convention
+of the first repository: OpenAI Codex / Anthropic models.  An Anthropic
+Fable 5 model is repository-reported to have supplied a separate cross-model
+audit of the cocycle, Dubouloz--Finston application, class formula,
+Hodge-rank cases, finite-field counts, and characteristic-$3$ reduction.
+The underlying audit artefact is not included in this release, so this
+account is not independently inspectable and is not claimed as blind or
+external reproduction, still less as human peer review.
+
+The proofs of \cref{thm:T-exotic,thm:class-formula,%
+thm:universal-exclusion,thm:char3-surjective} are mathematical arguments in
+the text.  The accompanying program checks explicit identities, eliminants,
+and point-count realisations.  Passing those checks does not prove that the
+program encodes every geometric object correctly; conversely, the theorems
+do not depend on extrapolating from the finite tests.
+
+The public priority boundary is as follows.  The normalised factorisation
+construction and the tangent $\A^3$ slice were discussed publicly on
+20--21 July 2026, and the first candidate paper records the broader
+degree-difference framework \cite{DegreeDifference,SpeyerThread,Tao}.
+Mondal's 21 July comment contains the prior finite-field indication that the
+quadratic--cubic source is not affine; the candidate additions here are the
+exact all-functional class formula and Hodge--Deligne argument
+\cite{SpeyerThread}.  No claim of priority or exhaustive novelty is made.
+As of 27 July 2026, the project maintainers were not aware of a formal
+antecedent containing
+\cref{thm:T-exotic,thm:class-formula,thm:universal-exclusion}; no systematic
+search log is included, and corrections are invited.
+
+\appendix
+
+\section{Exact verification ledger}\label{app:verification}
+
+The bundled deterministic Python program uses exact symbolic arithmetic for
+the algebraic identities and exhaustive enumeration for the listed finite
+fields.  It makes no network calls and no random choices.  Its checks are:
+
+\begin{enumerate}
+ \item the fibre direction, local sections, transition function, and reduced
+       cocycle of \cref{prop:T-torsor};
+ \item the independence minors and the normal-form conditions on
+       $-a^3+a^2b^2-b^3$;
+ \item the rank, reduced $D_2$ and $D_1$ loci, and empty $Z$ for the
+       functional of \cref{prop:generic-witness};
+ \item the point-count realisation of \cref{thm:class-formula} for every
+       projective quintic functional over $\F_2,\F_3,\F_5,\F_7$;
+ \item the out-of-sample $\F_{11}$ witness count;
+ \item the characteristic-$3$ reduction, determinant, collision, and
+       Artin--Schreier restriction; and
+ \item the simple-root first-moment identity of
+       \cref{cor:simple-root-moment} for $q=3,5,7,11,13$.
+\end{enumerate}
+
+\section{Finite-field census}\label{app:census}
+
+The exhaustive quadratic--cubic audit gives:
+\[
+\begin{array}{r@{\quad}r@{\quad}r@{\quad}r@{\quad}r}
+\toprule
+q&\#\Pj(V_5^\vee)(\F_q)&\min\#X_\ell&\max\#X_\ell&q^5\\
+\midrule
+2&63&16&28&32\\
+3&364&162&228&243\\
+5&3{,}906&2{,}500&3{,}030&3{,}125\\
+7&19{,}608&14{,}406&16{,}520&16{,}807\\
+\bottomrule
+\end{array}
+\]
+All $23{,}941$ projective functionals satisfy the predicted formula, with no
+mismatches.  No point count equals $q^5$.  This final observation is only a
+finite-field sanity check; varieties not isomorphic to affine space can have
+the same point count, and point-count variation across a few fields is not a
+replacement for the Hodge--Deligne proof.
+
+For the tangent cubic family, the exact distributions are:
+\[
+\begin{array}{r@{\quad}r@{\quad}r@{\quad}r@{\quad}r}
+\toprule
+q&N_0&N_1&N_3&N_1+3N_3\\
+\midrule
+3&6&18&3&27\\
+5&36&71&18&125\\
+7&102&190&51&343\\
+11&410&716&205&1{,}331\\
+13&684&1{,}171&342&2{,}197\\
+\bottomrule
+\end{array}
+\]
+In every row, $N_0=2N_3$ and the final column is $q^3$.
+
+\begin{thebibliography}{99}
+
+\bibitem{Adjamagbo}
+K.~Adjamagbo,
+\emph{On separable algebras over a U.F.D. and the Jacobian conjecture in any
+characteristic},
+in A. van den Essen (ed.), \emph{Automorphisms of Affine Spaces},
+Kluwer Academic Publishers, 1995, pp.~89--103.
+\url{https://doi.org/10.1007/978-94-015-8555-2_5}
+
+\bibitem{DuboulozFinston}
+A.~Dubouloz and D.~R. Finston,
+\emph{On exotic affine $3$-spheres},
+J. Algebraic Geom. \textbf{23} (2014), no.~3, 445--469.
+\url{https://doi.org/10.1090/S1056-3911-2014-00612-3}
+Preprint: \url{https://arxiv.org/abs/1106.2900}.
+
+\bibitem{HuqKuruvilla}
+I.~Huq-Kuruvilla,
+\emph{An explicit characteristic-$2$ counterexample to the separable
+Jacobian conjecture},
+arXiv:2607.20968 (2026).
+\url{https://arxiv.org/abs/2607.20968}
+
+\bibitem{DegreeDifference}
+OpenAI Codex / Anthropic models,
+\emph{The degree-difference principle and affine slices of binary-form
+factorisation spaces},
+unrefereed candidate manuscript, version 0.1-candidate, 27 July 2026,
+GitHub repository maintained by Ian Pitchford, commit
+\texttt{38bb6c2054fd1e231233ee9c1bbd8ebf7b666685}.
+\url{https://github.com/ipitchford/degree-difference-affine-slices}
+
+\bibitem{PetersSteenbrink}
+C.~A.~M. Peters and J.~H.~M. Steenbrink,
+\emph{Mixed Hodge Structures},
+Ergebnisse der Mathematik und ihrer Grenzgebiete, vol.~52,
+Springer, Berlin, 2008.
+\url{https://doi.org/10.1007/978-3-540-77017-6}
+
+\bibitem{Shaska}
+T.~Shaska,
+\emph{Graded Keller maps and the Jacobian Conjecture},
+arXiv:2607.20210 (2026).
+\url{https://arxiv.org/abs/2607.20210}
+
+\bibitem{SpeyerThread}
+D.~Speyer, S.~Mondal, W.~Sawin, and commenters,
+\emph{The new counterexample to the Jacobian conjecture},
+Secret Blogging Seminar, 20--27 July 2026.
+\url{https://sbseminar.wordpress.com/2026/07/20/the-new-counterexample-to-the-jacobian-conjecture/}
+
+\bibitem{Tao}
+T.~Tao,
+\emph{A digestion of the Jacobian conjecture counterexample},
+What's New, 21 July 2026.
+\url{https://terrytao.wordpress.com/2026/07/21/a-digestion-of-the-jacobian-conjecture-counterexample/}
+
+\end{thebibliography}
+
+\end{document}

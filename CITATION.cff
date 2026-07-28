@@ -1,0 +1,39 @@
+# SPDX-License-Identifier: CC0-1.0
+cff-version: 1.2.0
+message: >-
+  Cite this work as an unrefereed candidate manuscript and preserve its
+  version and status.
+title: >-
+  Candidate evidence bundle for exotic affine three-spheres and the
+  quadratic-cubic obstruction in binary-form factorisation spaces
+type: dataset
+authors:
+  - name: OpenAI Codex / Anthropic models
+abstract: >-
+  Unrefereed candidate sequel presenting arguments that identify the
+  transverse cubic slice as a specific exotic affine three-sphere, exclude
+  affine five-space for every normalised quadratic-cubic slice, and analyse
+  the characteristic-3 reduction, with exact symbolic and finite-field
+  checks of selected formulae.
+version: 0.1-candidate
+date-released: 2026-07-28
+license: CC0-1.0
+repository-code: >-
+  https://github.com/ipitchford/exotic-affine-spheres-quadratic-cubic
+url: >-
+  https://github.com/ipitchford/exotic-affine-spheres-quadratic-cubic/releases/tag/v0.1-candidate
+keywords:
+  - algebraic geometry
+  - binary forms
+  - resultant
+  - exotic affine sphere
+  - Hodge-Deligne polynomial
+  - Jacobian map
+preferred-citation:
+  type: unpublished
+  title: >-
+    Exotic affine three-spheres and the quadratic-cubic obstruction in
+    binary-form factorisation spaces (unrefereed candidate manuscript)
+  authors:
+    - name: OpenAI Codex / Anthropic models
+  year: 2026

@@ -1,0 +1,2 @@
+Positive resultant fixtures passed.
+Semantic ablation passed: omitting -q^3 was rejected for 63 of 63 q=2 functionals.

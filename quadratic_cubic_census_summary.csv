@@ -1,0 +1,5 @@
+q,projective_functionals,minimum_X_points,maximum_X_points,affine_5_points,functionals_with_q5_points,formula_mismatches
+2,63,16,28,32,0,0
+3,364,162,228,243,0,0
+5,3906,2500,3030,3125,0,0
+7,19608,14406,16520,16807,0,0

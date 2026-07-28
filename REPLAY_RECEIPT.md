@@ -1,0 +1,86 @@
+<!-- SPDX-License-Identifier: CC0-1.0 -->
+
+# Replay and build receipt
+
+## Release identity
+
+- **Title:** *Exotic affine three-spheres and the quadratic-cubic obstruction in binary-form factorisation spaces*
+- **Status:** unrefereed candidate manuscript
+- **Version:** 0.1-candidate
+- **Manuscript date:** 27 July 2026
+- **First public candidate release:** 28 July 2026
+- **Receipt generated:** 2026-07-28T01:26:45Z
+- **Foundation paper:** public commit `38bb6c2054fd1e231233ee9c1bbd8ebf7b666685` of `ipitchford/degree-difference-affine-slices`
+- **Supplied archive SHA-256:** `eb519d08747e8354862f14eb62da4133e2863198fee8e3f0a9ed3eec49d1e6ea`
+
+## Recorded environment
+
+- Python: 3.13.5
+- SymPy: 1.14.0
+- NumPy: 2.3.5
+- mpmath: 1.3.0
+- macOS 26.5.2, arm64
+- Tectonic: 0.16.9
+- qpdf: 12.3.2
+- pdfinfo: 26.01.0
+
+## Verification replay
+
+From the release root:
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+make PYTHON=.venv/bin/python verify
+```
+
+The final command:
+
+1. reruns the verifier into `build/generated/`;
+2. compares its standard output byte-for-byte with `verification_output.txt`;
+3. compares all three generated CSVs byte-for-byte with the checked-in tables;
+4. requires optimized mode to fail closed with the expected diagnostic;
+5. runs known resultant fixtures and a point-count formula ablation; and
+6. verifies `MANIFEST.sha256`.
+
+The candidate-release replay completed successfully in about 12 seconds on
+the recorded Mac environment. Runtime is descriptive, not a performance
+guarantee.
+
+## PDF rebuild and inspection
+
+```sh
+make TECTONIC=tectonic pdf-tectonic
+qpdf --check build/paper.pdf
+pdftoppm -png -r 200 build/paper.pdf rendered-page
+```
+
+The released PDF contains 13 A4 pages. The final Tectonic build completed
+without unresolved references. The PDF opens successfully, is unencrypted,
+passes `qpdf --check`, and contains embedded, subset fonts. Text extraction
+succeeded, and every page was rendered and visually inspected for clipping,
+overlap, black squares, and broken glyphs. The local `make pdf` target
+requires a complete TeX Live installation; the installed TinyTeX lacked
+`mathtools`, so it was not used for the release PDF. Byte-for-byte PDF
+identity across TeX distributions is not claimed.
+
+## Core artefact hashes
+
+| File | SHA-256 |
+|---|---|
+| `paper.pdf` | `8e0112cadaea42d6b39aa843e87026be27eb865b70658f8f4e33599babbe5c1e` |
+| `paper.tex` | `2016896f6355b2136b4a68efcfde7ccda2c3112aaf52b909bbb1f0e99fb2b4b3` |
+| `verify_paper.py` | `bd4a2854a7d0cca7e9d899116c7dfdda5ec1b0138b7d97863c82b033dbace57d` |
+| `verification_output.txt` | `8ffca6118980a5e4ababb68ef7770edf42c69e937b5d5430d792def53c1e78f1` |
+| `test_controls.py` | `e3675143b497b1b60c0a5e8a59ed240a5411c36cb10ea7a90cc8750848a30c9c` |
+| `negative_control_output.txt` | `95995a6b974caa8c68c2949c6bf7c4246238685c1f5bcb0bbc33d7109a0cfd66` |
+
+The full release is bound by `MANIFEST.sha256`.
+
+## Assurance boundary
+
+A successful replay establishes agreement with the encoded exact identities,
+finite-field enumerations, recorded tables, and controls. It does not
+constitute independent external reproduction, peer review, formal
+verification of the geometric proofs, or a complete novelty determination.
+See `STATUS.md`, `ASSURANCE.md`, and `AI_INDEX.md`.

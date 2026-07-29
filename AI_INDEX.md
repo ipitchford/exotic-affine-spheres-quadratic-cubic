@@ -21,7 +21,10 @@ zenodo:
   version_doi: 10.5281/zenodo.21653108
   concept_doi: 10.5281/zenodo.21647606
   archive_file: exotic-affine-spheres-quadratic-cubic-0.1.1.zip
-  scope: exact citation-robustness candidate archive; final archive hash is recorded outside the immutable tag archive
+  published_at: 2026-07-29T09:23:27.388249+00:00
+  archive_sha256: de92abd2033cf65a2412cb070edd388ae2c3fd0d85a08660954d45408343d737
+  public_readback: unauthenticated download matched size, MD5 and SHA-256; fresh-extraction replay passed
+  scope: exact citation-robustness candidate archive; publication readback was added on main without moving the tag
 previous_version:
   version: 0.1-candidate
   version_doi: 10.5281/zenodo.21647607

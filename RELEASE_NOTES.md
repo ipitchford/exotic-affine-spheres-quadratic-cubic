@@ -15,6 +15,9 @@
 - GitHub tag:
   [`v0.1.1`](https://github.com/ipitchford/exotic-affine-spheres-quadratic-cubic/releases/tag/v0.1.1)
 - Archive: `exotic-affine-spheres-quadratic-cubic-0.1.1.zip`
+- Published: `2026-07-29T09:23:27.388249+00:00`
+- Archive SHA-256:
+  `de92abd2033cf65a2412cb070edd388ae2c3fd0d85a08660954d45408343d737`
 
 This release commits the exact 41-reply WordPress API response used for
 provenance, adds direct permalinks for Skooi, Shubhodip Mondal and David
@@ -34,9 +37,10 @@ identical to `v0.1-candidate`. The mathematical claim text, checker,
 generated ledgers and assurance class are unchanged.
 
 The raw thread snapshot contains third-party comments and is excluded from
-the repository's CC0 dedication. The final archive SHA-256 and Zenodo
-publication timestamp are recorded in release metadata outside the immutable
-tag archive.
+the repository's CC0 dedication. The publication timestamp and archive
+SHA-256 above were added to `main` only after unauthenticated public download,
+hash comparison and fresh-extraction replay. They do not alter the immutable
+tag or deposited archive.
 
 ## v0.1-candidate — initial candidate release
 

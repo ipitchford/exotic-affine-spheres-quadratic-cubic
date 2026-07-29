@@ -18,11 +18,14 @@
 - **Zenodo record:** [21653108](https://zenodo.org/records/21653108)
 - **GitHub tag:** [`v0.1.1`](https://github.com/ipitchford/exotic-affine-spheres-quadratic-cubic/releases/tag/v0.1.1)
 - **Archive:** `exotic-affine-spheres-quadratic-cubic-0.1.1.zip`
+- **Published:** `2026-07-29T09:23:27.388249+00:00`
+- **Archive SHA-256:** `de92abd2033cf65a2412cb070edd388ae2c3fd0d85a08660954d45408343d737`
 
-The exact DOI identifies the `v0.1.1` citation-robustness archive. Its final
-SHA-256 and Zenodo publication timestamp are recorded outside the immutable
-tag archive in the GitHub release and post-publication readback, avoiding a
-self-referential archive hash. The previous exact version remains
+The exact DOI identifies the `v0.1.1` citation-robustness archive. The
+publication timestamp and SHA-256 above were recorded on `main` after an
+unauthenticated Zenodo download and fresh-extraction replay; they are not
+inside the immutable tag archive, avoiding a self-referential archive hash.
+The previous exact version remains
 [10.5281/zenodo.21647607](https://doi.org/10.5281/zenodo.21647607).
 
 This bundle continues the candidate manuscript

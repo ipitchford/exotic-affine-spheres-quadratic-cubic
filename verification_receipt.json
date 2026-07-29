@@ -19,13 +19,13 @@
     "record_url": "https://zenodo.org/records/21653108",
     "version_doi": "10.5281/zenodo.21653108",
     "concept_doi": "10.5281/zenodo.21647606",
-    "published_at": null,
+    "published_at": "2026-07-29T09:23:27.388249+00:00",
     "archive": {
       "name": "exotic-affine-spheres-quadratic-cubic-0.1.1.zip",
-      "sha256": null,
-      "sha256_location": "GitHub release metadata and post-publication readback; omitted here to avoid a self-referential archive hash"
+      "sha256": "de92abd2033cf65a2412cb070edd388ae2c3fd0d85a08660954d45408343d737",
+      "sha256_location": "Post-publication main-branch readback metadata; omitted from the immutable tag archive to avoid a self-referential archive hash"
     },
-    "metadata_scope": "Reserved exact DOI sealed into the v0.1.1 archive before publication.",
+    "metadata_scope": "Reserved exact DOI sealed into the v0.1.1 archive before publication; timestamp and SHA-256 added on main after unauthenticated public readback.",
     "new_verification_replay": true
   },
   "previous_zenodo_version": {

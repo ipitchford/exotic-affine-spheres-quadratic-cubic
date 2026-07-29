@@ -21,11 +21,15 @@
 - **Concept DOI:** [10.5281/zenodo.21647606](https://doi.org/10.5281/zenodo.21647606)
 - **Record:** [https://zenodo.org/records/21653108](https://zenodo.org/records/21653108)
 - **Archive:** `exotic-affine-spheres-quadratic-cubic-0.1.1.zip`
+- **Published:** `2026-07-29T09:23:27.388249+00:00`
+- **Archive SHA-256:** `de92abd2033cf65a2412cb070edd388ae2c3fd0d85a08660954d45408343d737`
 
 The reserved exact DOI and tag are sealed into the archive. The archive cannot
 contain its own final SHA-256 or publication timestamp without changing
-itself; those values are recorded in the GitHub release and post-publication
-readback without moving `v0.1.1`.
+itself. The values above were therefore added to `main` after an
+unauthenticated Zenodo download matched the local ZIP at MD5, SHA-256 and byte
+count and the documented fresh-extraction replay passed. Tag `v0.1.1` was not
+moved.
 
 ## Previous v0.1-candidate archival addendum
 

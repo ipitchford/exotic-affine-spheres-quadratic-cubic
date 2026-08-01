@@ -31,6 +31,22 @@ previous_version:
   tag: v0.1-candidate
 ```
 
+## ClaimPack discovery
+
+```yaml
+format: ClaimPack v0.1 candidate
+package: claimpacks/exotic-affine-spheres-quadratic-cubic
+manifest: claimpacks/exotic-affine-spheres-quadratic-cubic/claimpack.json
+consumer_release: https://github.com/ipitchford/claimpack/releases/tag/v0.1.0-candidate.1
+distribution_status: post-release repository metadata
+```
+
+The package is a machine-readable representation for discovery and cautious
+reuse. Successful structural validation does not verify any mathematical
+claim, prove correspondence with every source passage, establish novelty, or
+alter the statuses below. It was not included in the historical `v0.1.1` tag
+or DOI archive.
+
 ## Global status
 
 - **Publication class:** unrefereed candidate manuscript.

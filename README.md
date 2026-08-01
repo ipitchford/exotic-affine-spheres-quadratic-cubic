@@ -10,6 +10,11 @@
 > review of the complete manuscript, peer review, end-to-end formalisation,
 > or exhaustive novelty determination is documented.
 
+Machine-readable discovery metadata is available through
+[`CLAIMPACK.md`](CLAIMPACK.md) and the embedded
+[`claimpack.json`](claimpacks/exotic-affine-spheres-quadratic-cubic/claimpack.json).
+It is post-release metadata and does not constitute verification.
+
 ## Persistent archive
 
 - **Current version:** `0.1.1` (unrefereed candidate)
